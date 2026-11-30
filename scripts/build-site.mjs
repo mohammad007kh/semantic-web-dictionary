@@ -153,13 +153,15 @@ urls.unshift({ loc: SITE });
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map((u) => `  <url>
-    <loc>${u.loc}</loc>
-    ${(u.alternates || []).map((a) => `
+    <loc>${u.loc}</loc>${(u.alternates || []).map((a) => `
     <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${a.href}"/>`).join('')}
   </url>`).join('\n')}
 </urlset>
 `;
 writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemap, 'utf8');
+
+// Plain-text sitemap: one URL per line (accepted by Search Console as a fallback).
+writeFileSync(path.join(ROOT, 'sitemap.txt'), `${urls.map((u) => u.loc).join('\n')}\n`, 'utf8');
 
 writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`, 'utf8');
 
@@ -213,4 +215,4 @@ writeFileSync(path.join(ROOT, '404.html'), page({
   route: '#/404', mainHtml: V.notFound(),
 }).replace(/<link rel="canonical"[^>]*>\s*/, '').replace('<!-- seo:start -->', '<!-- seo:start -->\n  <meta name="robots" content="noindex">'), 'utf8');
 
-console.log(`Built ${urls.length} indexable pages, sitemap.xml, robots.txt, llms.txt, llms-full.txt, 404.html`);
+console.log(`Built ${urls.length} indexable pages, sitemap.xml, sitemap.txt, robots.txt, llms.txt, llms-full.txt, 404.html`);
