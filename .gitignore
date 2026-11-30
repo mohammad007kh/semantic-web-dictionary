@@ -1,0 +1,9 @@
+# Local-only planning notes and the data build script (never published)
+.local/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
