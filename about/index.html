@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- seo:start -->
+  <base href="../">
+  <title>About &amp; privacy | Semantic Web Dictionary</title>
+  <meta name="description" content="Who made the Semantic Web Dictionary, what it stores in your browser (only your language and theme), licences and how to report a mistake.">
+  <link rel="canonical" href="https://mohammad007kh.github.io/semantic-web-dictionary/about/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Semantic Web Dictionary">
+  <meta property="og:title" content="About &amp; privacy | Semantic Web Dictionary">
+  <meta property="og:description" content="Who made the Semantic Web Dictionary, what it stores in your browser (only your language and theme), licences and how to report a mistake.">
+  <meta property="og:url" content="https://mohammad007kh.github.io/semantic-web-dictionary/about/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <!-- seo:end -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111615" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234e52'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='bold'%3ESW%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Apply the saved theme before first paint (no flash of the wrong theme).
+    try {
+      var saved = localStorage.getItem('sw-theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) { /* storage unavailable: follow the system theme */ }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-route="#/about" data-prerendered>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">SW</span>
+        <span class="brand-text"><span class="brand-long">Semantic Web </span><em>Dictionary</em></span>
+      </a>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the dictionary</label>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+               placeholder="Type a word… e.g. ontology, OWA, some" aria-describedby="search-hint">
+        <kbd class="search-kbd" id="search-hint" aria-hidden="true">/</kbd>
+      </div>
+      <nav class="topnav" aria-label="Main">
+        <a href="#/topics">Topics</a>
+        <a href="#/az/a">A–Z</a>
+        <button type="button" class="icon-btn" id="random" title="Random term" aria-label="Random term">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3"/><circle cx="15.5" cy="15.5" r="1.3"/><circle cx="15.5" cy="8.5" r="1.3"/><circle cx="8.5" cy="15.5" r="1.3"/></svg>
+        </button>
+        <div class="settings-wrap">
+          <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings" title="Theme" aria-label="Theme settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          </button>
+          <div class="settings" id="settings" hidden>
+            <fieldset>
+              <legend>Theme</legend>
+              <label><input type="radio" name="theme" value="system"> System <span class="muted" id="theme-system-state"></span></label>
+              <label><input type="radio" name="theme" value="light"> Light</label>
+              <label><input type="radio" name="theme" value="dark"> Dark</label>
+            </fieldset>
+            <p class="settings-note">Saved only in this browser. <a href="#/about">Privacy</a></p>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"><section class="page prose">
+      <h1 class="page-title">About &amp; privacy</h1>
+      <p class="lede">A free Semantic Web dictionary, made by a student who got tired of answering the same questions.</p>
+
+      <h2>Privacy</h2>
+      <ul>
+        <li><strong>No cookies, no analytics, no ads, no accounts.</strong> The site makes no requests to third parties; fonts are served from this site.</li>
+        <li>Your choices are saved <strong>only in this browser</strong> (localStorage) so you do not have to pick them again: <code>sw-lang</code> (result language), <code>sw-theme</code> (colour theme) and <code>sw-more-open</code> (whether “Other matches” starts open). They never leave your device.</li>
+        <li>The site is hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</li>
+      </ul>
+      <p><button type="button" class="btn btn-small" data-reset>Reset my preferences</button> <span class="muted small" data-reset-status role="status"></span></p>
+
+      <h2>Disclaimer</h2>
+      <ul>
+        <li>This is an independent student project. It is not affiliated with or endorsed by the W3C, Stanford University, any other university, or any software vendor. Names such as W3C, OWL, Protégé and Java belong to their owners and are used only to describe the technologies.</li>
+        <li>I wrote the definitions in my own words. The worked examples use a small, made-up allergy-checking scenario.</li>
+        <li>The Turkish, Persian and Arabic texts were machine-translated, then checked by automated tests and a second AI review. No native speaker has checked them yet, so they may contain mistakes. The English text is the reference, and corrections are very welcome.</li>
+        <li>Provided for learning, as is, without warranty.</li>
+      </ul>
+
+      <h2>Licences</h2>
+      <ul>
+        <li>Code: MIT licence.</li>
+        <li>Dictionary text: CC BY 4.0, except the illustrative example scenario, which is not covered by this licence.</li>
+        <li>Fonts (Inter, Fraunces, JetBrains Mono, Vazirmatn, Noto Naskh Arabic): SIL Open Font License 1.1; licence files are in the <code>fonts</code> folder.</li>
+      </ul>
+
+      <h2>Found a mistake or a problem?</h2>
+      <p>Please <a href="https://github.com/mohammad007kh/semantic-web-dictionary/issues" rel="noopener">open an issue on GitHub</a>. If you believe something here infringes your rights, open an issue and I will look at it quickly and take it down if needed.</p>
+    </section></main>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <footer class="footer">
+    <p class="footer-love">Made with lots of <span class="heart" aria-label="love" role="img">♥</span> for Semantic Web lovers.</p>
+    <p class="footer-links">
+      <a href="#/about">About &amp; privacy</a>
+      <a href="https://github.com/mohammad007kh/semantic-web-dictionary/issues" rel="noopener">Report a mistake</a>
+      <a href="https://github.com/mohammad007kh/semantic-web-dictionary" rel="noopener">Source</a>
+    </p>
+    <p class="footer-note">No cookies, no tracking. Your language and theme choices are saved only in this browser.</p>
+  </footer>
+
+  <noscript><p class="noscript">This dictionary needs JavaScript to search.</p></noscript>
+  <script src="js/terms-data.js"></script>
+  <script src="js/i18n/names.js"></script>
+  <script src="js/visuals-data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/format.js"></script>
+  <script src="js/diagram.js"></script>
+  <script src="js/prefs.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

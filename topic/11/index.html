@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- seo:start -->
+  <base href="../../">
+  <title>Programming: OWL API, SWRLAPI, SQWRL | Semantic Web Dictionary</title>
+  <meta name="description" content="The same ideas from Java: build the ontology, ask the reasoner, run rules, query results. 34 terms, from the basics up.">
+  <link rel="canonical" href="https://mohammad007kh.github.io/semantic-web-dictionary/topic/11/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Semantic Web Dictionary">
+  <meta property="og:title" content="Programming: OWL API, SWRLAPI, SQWRL | Semantic Web Dictionary">
+  <meta property="og:description" content="The same ideas from Java: build the ontology, ask the reasoner, run rules, query results. 34 terms, from the basics up.">
+  <meta property="og:url" content="https://mohammad007kh.github.io/semantic-web-dictionary/topic/11/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <!-- seo:end -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111615" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234e52'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='bold'%3ESW%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Apply the saved theme before first paint (no flash of the wrong theme).
+    try {
+      var saved = localStorage.getItem('sw-theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) { /* storage unavailable: follow the system theme */ }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-route="#/topic/11" data-prerendered>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">SW</span>
+        <span class="brand-text"><span class="brand-long">Semantic Web </span><em>Dictionary</em></span>
+      </a>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the dictionary</label>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+               placeholder="Type a word… e.g. ontology, OWA, some" aria-describedby="search-hint">
+        <kbd class="search-kbd" id="search-hint" aria-hidden="true">/</kbd>
+      </div>
+      <nav class="topnav" aria-label="Main">
+        <a href="#/topics">Topics</a>
+        <a href="#/az/a">A–Z</a>
+        <button type="button" class="icon-btn" id="random" title="Random term" aria-label="Random term">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3"/><circle cx="15.5" cy="15.5" r="1.3"/><circle cx="15.5" cy="8.5" r="1.3"/><circle cx="8.5" cy="15.5" r="1.3"/></svg>
+        </button>
+        <div class="settings-wrap">
+          <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings" title="Theme" aria-label="Theme settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          </button>
+          <div class="settings" id="settings" hidden>
+            <fieldset>
+              <legend>Theme</legend>
+              <label><input type="radio" name="theme" value="system"> System <span class="muted" id="theme-system-state"></span></label>
+              <label><input type="radio" name="theme" value="light"> Light</label>
+              <label><input type="radio" name="theme" value="dark"> Dark</label>
+            </fieldset>
+            <p class="settings-note">Saved only in this browser. <a href="#/about">Privacy</a></p>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"><section class="page">
+      <p class="eyebrow">Topic 11 of 13 · 34 terms</p>
+      <h1 class="page-title">Programming: OWL API, SWRLAPI, SQWRL</h1>
+      <p class="lede">The same ideas from Java: build the ontology, ask the reasoner, run rules, query results.</p>
+      <div class="page-bar"><fieldset class="langpick" data-langpick>
+      <legend>Show results in</legend>
+      <div class="seg"><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="en" checked>
+        <span lang="en" dir="ltr">English</span><span class="sr-only"> (English)</span>
+      </label><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="tr">
+        <span lang="tr" dir="ltr">Türkçe</span><span class="sr-only"> (Turkish)</span>
+      </label><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="fa">
+        <span lang="fa" dir="rtl">فارسی</span><span class="sr-only"> (Persian)</span>
+      </label><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="ar">
+        <span lang="ar" dir="rtl">العربية</span><span class="sr-only"> (Arabic)</span>
+      </label></div>
+      
+    </fieldset></div>
+      <ol class="path"><li><a href="term/owl-api/"><span class="path-num">208</span><span class="path-name">OWL API</span><span class="path-text" lang="en" dir="ltr">Java library that works at the axiom level, not the triple level, with one interface for all reasoners.</span></a></li><li><a href="term/owlontologymanager/"><span class="path-num">209</span><span class="path-name">OWLOntologyManager</span><span class="path-text" lang="en" dir="ltr">Loads, saves and applies changes.</span></a></li><li><a href="term/owldatafactory/"><span class="path-num">210</span><span class="path-name">OWLDataFactory</span><span class="path-text" lang="en" dir="ltr">Makes entities and axioms. A factory, not a store.</span></a></li><li><a href="term/owlontology-a-set-of-axioms/"><span class="path-num">211</span><span class="path-name">OWLOntology (a set of axioms)</span><span class="path-text" lang="en" dir="ltr">An ontology is an unordered set of axioms with no duplicates; entities exist only through axioms.</span></a></li><li><a href="term/owlentity-owlclassexpression-owlaxiom/"><span class="path-num">212</span><span class="path-name">OWLEntity / OWLClassExpression / OWLAxiom</span><span class="path-text" lang="en" dir="ltr">Everything is an OWLObject. Entities have IRIs; class expressions are named or anonymous classes; only axioms…</span></a></li><li><a href="term/reference-vs-adding-addaxiom/"><span class="path-num">213</span><span class="path-name">Reference vs adding (addAxiom)</span><span class="path-text" lang="en" dir="ltr">getOWLClass(...) only makes a reference; only addAxiom changes the ontology.</span></a></li><li><a href="term/declaration-axiom/"><span class="path-num">214</span><span class="path-name">Declaration axiom</span><span class="path-text" lang="en" dir="ltr">Says an entity exists. Not needed when another axiom already mentions it.</span></a></li><li><a href="term/assertion-axioms/"><span class="path-num">215</span><span class="path-name">Assertion axioms</span><span class="path-text" lang="en" dir="ltr">ABox facts in code: ClassAssertion (Protégé&#39;s Types row), ObjectPropertyAssertion(P, subject, object),…</span></a></li><li><a href="term/getowlliteral-and-literal-types/"><span class="path-num">216</span><span class="path-name">getOWLLiteral and literal types</span><span class="path-text" lang="en" dir="ltr">The Java argument type decides the literal type.</span></a></li><li><a href="term/signature/"><span class="path-num">217</span><span class="path-name">Signature</span><span class="path-text" lang="en" dir="ltr">All entities named in the ontology. Not the same as the axiom count.</span></a></li><li><a href="term/entitysearcher/"><span class="path-num">218</span><span class="path-name">EntitySearcher</span><span class="path-text" lang="en" dir="ltr">Reads asserted values only; inferred values need the reasoner.</span></a></li><li><a href="term/ontology-change-addaxiom-removeaxiom/"><span class="path-num">219</span><span class="path-name">Ontology change (AddAxiom / RemoveAxiom)</span><span class="path-text" lang="en" dir="ltr">Batch changes. Removal needs the exact same axiom; a different literal type fails silently.</span></a></li><li><a href="term/change-listener-audit-trail/"><span class="path-num">220</span><span class="path-name">Change listener (audit trail)</span><span class="path-text" lang="en" dir="ltr">Logs every added and removed axiom: who added what, when.</span></a></li><li><a href="term/imports-and-import-closure/"><span class="path-num">221</span><span class="path-name">Imports and import closure</span><span class="path-text" lang="en" dir="ltr">One ontology imports another. Imports.INCLUDED reads the closure; reasoners always use it. AutoIRIMapper maps…</span></a></li><li><a href="term/document-format/"><span class="path-num">222</span><span class="path-name">Document format</span><span class="path-text" lang="en" dir="ltr">Class that picks the output syntax.</span></a></li><li><a href="term/profile-checker/"><span class="path-num">223</span><span class="path-name">Profile checker</span><span class="path-text" lang="en" dir="ltr">Tests whether an ontology is inside a profile and lists violations. Adding rules does not push it out of DL;…</span></a></li><li><a href="term/version-pinning/"><span class="path-num">224</span><span class="path-name">Version pinning</span><span class="path-text" lang="en" dir="ltr">Keep the whole project on one OWL API branch; mixed versions cause NoSuchMethodError.</span></a></li><li><a href="term/owlreasoner-reasonerfactory/"><span class="path-num">225</span><span class="path-name">OWLReasoner / ReasonerFactory</span><span class="path-text" lang="en" dir="ltr">One interface, many engines; only the factory line changes.</span></a></li><li><a href="term/reasoner-queries/"><span class="path-num">226</span><span class="path-name">Reasoner queries</span><span class="path-text" lang="en" dir="ltr">isConsistent(); getUnsatisfiableClasses(); getSubClasses / getSuperClasses(c, direct); getInstances(c,…</span></a></li><li><a href="term/buffering-and-flush/"><span class="path-num">227</span><span class="path-name">Buffering and flush()</span><span class="path-text" lang="en" dir="ltr">The reasoner buffers changes; after an edit call flush() or make a new reasoner, or you get old results.</span></a></li><li><a href="term/precomputeinferences/"><span class="path-num">228</span><span class="path-name">precomputeInferences</span><span class="path-text" lang="en" dir="ltr">Computes the hierarchy and class assertions up front.</span></a></li><li><a href="term/inferredontologygenerator/"><span class="path-num">229</span><span class="path-name">InferredOntologyGenerator</span><span class="path-text" lang="en" dir="ltr">Writes chosen kinds of inferred axioms into the ontology. Pick only what readers need.</span></a></li><li><a href="term/explanationgenerator/"><span class="path-num">230</span><span class="path-name">ExplanationGenerator</span><span class="path-text" lang="en" dir="ltr">The code version of Protégé&#39;s Explain.</span></a></li><li><a href="term/swrlapi/"><span class="path-num">231</span><span class="path-name">SWRLAPI</span><span class="path-text" lang="en" dir="ltr">Stanford library that reads and writes rules and hands them to the engine. One Maven dependency brings…</span></a></li><li><a href="term/swrlruleengine-and-infer/"><span class="path-num">232</span><span class="path-name">SWRLRuleEngine and infer()</span><span class="path-text" lang="en" dir="ltr">createSWRLRuleEngine(ont), then infer(): transfer, run, write back. The code version of the three buttons.…</span></a></li><li><a href="term/createswrlrule/"><span class="path-num">233</span><span class="path-name">createSWRLRule</span><span class="path-text" lang="en" dir="ltr">Adds a rule as text in Protégé syntax; a bad rule raises SWRLParseException or SWRLRuleEngineException.</span></a></li><li><a href="term/sqwrl/"><span class="path-num">234</span><span class="path-name">SQWRL</span><span class="path-text" lang="en" dir="ltr">Semantic Query-Enhanced Web Rule Language: a SWRL body with a query operator in the head. Returns a table and…</span></a></li><li><a href="term/sqwrl-select-selectdistinct/"><span class="path-num">235</span><span class="path-name">sqwrl:select / selectDistinct</span><span class="path-text" lang="en" dir="ltr">Chooses columns; selectDistinct drops repeats.</span></a></li><li><a href="term/aggregates-count-sum-avg-min-max/"><span class="path-num">236</span><span class="path-name">Aggregates (count, sum, avg, min, max)</span><span class="path-text" lang="en" dir="ltr">Summaries over the matches.</span></a></li><li><a href="term/orderby-orderbydescending-limit-columnnames/"><span class="path-num">237</span><span class="path-name">orderBy / orderByDescending / limit / columnNames</span><span class="path-text" lang="en" dir="ltr">Sort, cap the rows, name the columns.</span></a></li><li><a href="term/set-operations-makeset-difference-intersection/"><span class="path-num">238</span><span class="path-name">Set operations (makeSet, difference, intersection)</span><span class="path-text" lang="en" dir="ltr">Build sets and combine them. Set difference gives negation at query level: a closed world inside the query…</span></a></li><li><a href="term/sqwrlqueryengine-sqwrlresult/"><span class="path-num">239</span><span class="path-name">SQWRLQueryEngine / SQWRLResult</span><span class="path-text" lang="en" dir="ltr">Run a named query from Java and read rows like JDBC. The wrong getter throws, so nothing fails silently.</span></a></li><li><a href="term/sqwrltab/"><span class="path-num">240</span><span class="path-name">SQWRLTab</span><span class="path-text" lang="en" dir="ltr">Protégé tab to run queries and save results as CSV. Safe to experiment: it changes nothing.</span></a></li><li><a href="term/eight-step-pipeline-main-java/"><span class="path-num">241</span><span class="path-name">Eight-step pipeline (Main.java)</span><span class="path-text" lang="en" dir="ltr">Load → inventory → HermiT pre-check → set up rule engine → infer() → SQWRL → HermiT post-check → save the…</span></a></li></ol>
+      <nav class="pager" aria-label="Topics">
+        <a class="pager-prev" href="topic/10/"><span>Previous topic</span>Rules: SWRL</a>
+        <a class="pager-next" href="topic/12/"><span>Next topic</span>Semantic web services</a>
+      </nav>
+    </section></main>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <footer class="footer">
+    <p class="footer-love">Made with lots of <span class="heart" aria-label="love" role="img">♥</span> for Semantic Web lovers.</p>
+    <p class="footer-links">
+      <a href="#/about">About &amp; privacy</a>
+      <a href="https://github.com/mohammad007kh/semantic-web-dictionary/issues" rel="noopener">Report a mistake</a>
+      <a href="https://github.com/mohammad007kh/semantic-web-dictionary" rel="noopener">Source</a>
+    </p>
+    <p class="footer-note">No cookies, no tracking. Your language and theme choices are saved only in this browser.</p>
+  </footer>
+
+  <noscript><p class="noscript">This dictionary needs JavaScript to search.</p></noscript>
+  <script src="js/terms-data.js"></script>
+  <script src="js/i18n/names.js"></script>
+  <script src="js/visuals-data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/format.js"></script>
+  <script src="js/diagram.js"></script>
+  <script src="js/prefs.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

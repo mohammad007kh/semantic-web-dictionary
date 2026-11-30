@@ -12,12 +12,26 @@
     EXAMPLE: 10,
   };
 
-  /** @param {string} s @returns {string} */
+  // Letter variants unified so Arabic- and Persian-keyboard spellings match.
+  const LETTER_MAP = {
+    'ي': 'ی', 'ى': 'ی', 'ئ': 'ی', 'ك': 'ک', 'ة': 'ه', 'ؤ': 'و',
+    'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ı': 'i',
+  };
+  const LETTER_RE = new RegExp(`[${Object.keys(LETTER_MAP).join('')}]`, 'g');
+  const DIGITS_RE = /[٠-٩۰-۹]/g;
+
+  /** Lowercases, strips diacritics, unifies script variants, collapses punctuation. */
   function normalize(s) {
     return String(s)
-      .normalize('NFKD').replace(/[̀-ͯ]/g, '')
+      .replace(/İ/g, 'i')
+      .normalize('NFKD')
+      .replace(/\p{M}/gu, '') // accents, Arabic tashkeel, dot of i̇
       .toLowerCase()
-      .replace(/[^a-z0-9]+/g, ' ')
+      .replace(/[‌‍]/g, ' ') // ZWNJ/ZWJ act as word breaks
+      .replace(/ـ/g, '') // tatweel
+      .replace(LETTER_RE, (c) => LETTER_MAP[c])
+      .replace(DIGITS_RE, (d) => String((d.charCodeAt(0) & 0xf) % 10))
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
       .trim();
   }
 

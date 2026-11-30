@@ -1,0 +1,31 @@
+# Semantic Web Dictionary
+
+> A free dictionary of 258 Semantic Web terms (RDF, RDFS, OWL 2, SPARQL, SWRL, SQWRL, XML Schema, the OWL API, OWL-S). Each entry has a plain definition, a worked example, the terms to learn first, and the terms it leads to. Entries are available in English, Turkish, Persian and Arabic.
+
+Terms are ordered so that each one depends only on earlier terms. Term pages live at https://mohammad007kh.github.io/semantic-web-dictionary/term/<slug>/ (English), https://mohammad007kh.github.io/semantic-web-dictionary/tr/term/<slug>/, https://mohammad007kh.github.io/semantic-web-dictionary/fa/term/<slug>/ and https://mohammad007kh.github.io/semantic-web-dictionary/ar/term/<slug>/. The English text is the reference version; the dictionary text is licensed CC BY 4.0.
+
+## Full text
+
+- [All entries in English, as Markdown](https://mohammad007kh.github.io/semantic-web-dictionary/llms-full.txt): every term with its meaning, example and prerequisites.
+
+## Topics
+
+- [Core ideas](https://mohammad007kh.github.io/semantic-web-dictionary/topic/1/): What the Semantic Web is for, and the building blocks every later term uses.
+- [IRIs and namespaces](https://mohammad007kh.github.io/semantic-web-dictionary/topic/2/): Every resource gets a global name; shared names are what let data merge.
+- [XML and XML Schema](https://mohammad007kh.github.io/semantic-web-dictionary/topic/3/): How data travels as text, and how a schema checks it.
+- [RDF and SPARQL](https://mohammad007kh.github.io/semantic-web-dictionary/topic/4/): Everything becomes a triple, triples form a graph, and SPARQL asks questions of the graph.
+- [RDFS](https://mohammad007kh.github.io/semantic-web-dictionary/topic/5/): Classes, hierarchies, domains and ranges, and the first real inferences.
+- [OWL basics](https://mohammad007kh.github.io/semantic-web-dictionary/topic/6/): OWL adds logic on top of RDFS: individuals, identity and property characteristics.
+- [Restrictions and advanced OWL](https://mohammad007kh.github.io/semantic-web-dictionary/topic/7/): Unnamed classes built from conditions.
+- [Protégé in practice](https://mohammad007kh.github.io/semantic-web-dictionary/topic/8/): Building ontologies, running the reasoner, reading explanations, saving inferences.
+- [How reasoners work](https://mohammad007kh.github.io/semantic-web-dictionary/topic/9/): What happens inside a reasoner, and how reasoners differ.
+- [Rules: SWRL](https://mohammad007kh.github.io/semantic-web-dictionary/topic/10/): What OWL cannot say (arithmetic, multi-property chains), rules can.
+- [Programming: OWL API, SWRLAPI, SQWRL](https://mohammad007kh.github.io/semantic-web-dictionary/topic/11/): The same ideas from Java: build the ontology, ask the reasoner, run rules, query results.
+- [Semantic web services](https://mohammad007kh.github.io/semantic-web-dictionary/topic/12/): Describing a service with an ontology so machines can find, call and chain it.
+- [Related standards](https://mohammad007kh.github.io/semantic-web-dictionary/topic/13/): Neighbouring standards worth knowing.
+
+## Optional
+
+- [About, privacy and licences](https://mohammad007kh.github.io/semantic-web-dictionary/about/)
+- [Sitemap](https://mohammad007kh.github.io/semantic-web-dictionary/sitemap.xml)
+- [Source code](https://github.com/mohammad007kh/semantic-web-dictionary)

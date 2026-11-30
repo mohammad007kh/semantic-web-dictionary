@@ -1,0 +1,28 @@
+Dictionary content licence
+
+The dictionary text in this repository (definitions, explanations, topic
+descriptions and their Turkish, Persian and Arabic versions in js/terms-data.js
+and js/i18n/) is licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "Semantic Web Dictionary by Mohammad Khoddami,
+https://github.com/mohammad007kh/semantic-web-dictionary"
+
+Not covered by this licence:
+- The illustrative example scenario used in the worked examples and diagrams
+  (an allergy-checking ontology and its sample individuals, rules and results).
+  It is included for teaching purposes only and is not offered under CC BY 4.0.
+- Names of standards, products and organisations (for example W3C, RDF, OWL,
+  SPARQL, Protégé, Java). They belong to their respective owners and are used
+  only to describe the technologies.
+- The fonts in the fonts/ folder (SIL Open Font License 1.1).
+- The source code (MIT, see LICENSE).
+
+Translations were machine-translated and checked by automated tests and a
+second AI review, not yet by a native speaker. The English text is the
+reference version.
+
+If you believe any material here infringes your rights, please open an issue at
+https://github.com/mohammad007kh/semantic-web-dictionary/issues and it will be
+reviewed and, where appropriate, removed promptly.

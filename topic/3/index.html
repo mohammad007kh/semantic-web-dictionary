@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- seo:start -->
+  <base href="../../">
+  <title>XML and XML Schema | Semantic Web Dictionary</title>
+  <meta name="description" content="How data travels as text, and how a schema checks it. 38 terms, from the basics up.">
+  <link rel="canonical" href="https://mohammad007kh.github.io/semantic-web-dictionary/topic/3/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Semantic Web Dictionary">
+  <meta property="og:title" content="XML and XML Schema | Semantic Web Dictionary">
+  <meta property="og:description" content="How data travels as text, and how a schema checks it. 38 terms, from the basics up.">
+  <meta property="og:url" content="https://mohammad007kh.github.io/semantic-web-dictionary/topic/3/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <!-- seo:end -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111615" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234e52'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='bold'%3ESW%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Apply the saved theme before first paint (no flash of the wrong theme).
+    try {
+      var saved = localStorage.getItem('sw-theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) { /* storage unavailable: follow the system theme */ }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-route="#/topic/3" data-prerendered>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">SW</span>
+        <span class="brand-text"><span class="brand-long">Semantic Web </span><em>Dictionary</em></span>
+      </a>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the dictionary</label>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+               placeholder="Type a word… e.g. ontology, OWA, some" aria-describedby="search-hint">
+        <kbd class="search-kbd" id="search-hint" aria-hidden="true">/</kbd>
+      </div>
+      <nav class="topnav" aria-label="Main">
+        <a href="#/topics">Topics</a>
+        <a href="#/az/a">A–Z</a>
+        <button type="button" class="icon-btn" id="random" title="Random term" aria-label="Random term">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3"/><circle cx="15.5" cy="15.5" r="1.3"/><circle cx="15.5" cy="8.5" r="1.3"/><circle cx="8.5" cy="15.5" r="1.3"/></svg>
+        </button>
+        <div class="settings-wrap">
+          <button type="button" class="icon-btn" id="settings-btn" aria-expanded="false" aria-controls="settings" title="Theme" aria-label="Theme settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          </button>
+          <div class="settings" id="settings" hidden>
+            <fieldset>
+              <legend>Theme</legend>
+              <label><input type="radio" name="theme" value="system"> System <span class="muted" id="theme-system-state"></span></label>
+              <label><input type="radio" name="theme" value="light"> Light</label>
+              <label><input type="radio" name="theme" value="dark"> Dark</label>
+            </fieldset>
+            <p class="settings-note">Saved only in this browser. <a href="#/about">Privacy</a></p>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"><section class="page">
+      <p class="eyebrow">Topic 3 of 13 · 38 terms</p>
+      <h1 class="page-title">XML and XML Schema</h1>
+      <p class="lede">How data travels as text, and how a schema checks it.</p>
+      <div class="page-bar"><fieldset class="langpick" data-langpick>
+      <legend>Show results in</legend>
+      <div class="seg"><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="en" checked>
+        <span lang="en" dir="ltr">English</span><span class="sr-only"> (English)</span>
+      </label><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="tr">
+        <span lang="tr" dir="ltr">Türkçe</span><span class="sr-only"> (Turkish)</span>
+      </label><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="fa">
+        <span lang="fa" dir="rtl">فارسی</span><span class="sr-only"> (Persian)</span>
+      </label><label class="seg-opt">
+        <input type="radio" name="lang-topic" value="ar">
+        <span lang="ar" dir="rtl">العربية</span><span class="sr-only"> (Arabic)</span>
+      </label></div>
+      
+    </fieldset></div>
+      <ol class="path"><li><a href="term/xml/"><span class="path-num">32</span><span class="path-name">XML</span><span class="path-text" lang="en" dir="ltr">A text format that marks data up with tags. No fixed tag set; it carries structure, not meaning.</span></a></li><li><a href="term/element/"><span class="path-num">33</span><span class="path-name">Element</span><span class="path-text" lang="en" dir="ltr">A tagged unit: start tag, content, end tag.</span></a></li><li><a href="term/attribute/"><span class="path-num">34</span><span class="path-name">Attribute</span><span class="path-text" lang="en" dir="ltr">A name=&quot;value&quot; pair in a start tag. Cannot repeat or hold structure. Rule of thumb: identity and metadata as…</span></a></li><li><a href="term/root-element/"><span class="path-num">35</span><span class="path-name">Root element</span><span class="path-text" lang="en" dir="ltr">The single outermost element.</span></a></li><li><a href="term/prolog-xml-declaration/"><span class="path-num">36</span><span class="path-name">Prolog (XML declaration)</span><span class="path-text" lang="en" dir="ltr">The first line, stating version and encoding.</span></a></li><li><a href="term/comment/"><span class="path-num">37</span><span class="path-name">Comment</span><span class="path-text" lang="en" dir="ltr">Text the parser ignores.</span></a></li><li><a href="term/pcdata-text-content/"><span class="path-num">38</span><span class="path-name">PCDATA (text content)</span><span class="path-text" lang="en" dir="ltr">Parsed character data: the text inside an element.</span></a></li><li><a href="term/empty-element/"><span class="path-num">39</span><span class="path-name">Empty element</span><span class="path-text" lang="en" dir="ltr">An element with no content, closed in one tag.</span></a></li><li><a href="term/well-formed/"><span class="path-num">40</span><span class="path-name">Well-formed</span><span class="path-text" lang="en" dir="ltr">Follows XML&#39;s syntax rules: one root, every tag closed, correct nesting, case-sensitive names, quoted…</span></a></li><li><a href="term/entity-reference/"><span class="path-num">41</span><span class="path-name">Entity reference</span><span class="path-text" lang="en" dir="ltr">An escape code for a special character: &amp;lt; &amp;gt; &amp;amp; &amp;quot; &amp;apos;.</span></a></li><li><a href="term/cdata-section/"><span class="path-num">42</span><span class="path-name">CDATA section</span><span class="path-text" lang="en" dir="ltr">A block the parser leaves uninterpreted, so &lt; and &amp; can appear raw.</span></a></li><li><a href="term/encoding-utf-8-bom/"><span class="path-num">43</span><span class="path-name">Encoding (UTF-8, BOM)</span><span class="path-text" lang="en" dir="ltr">How characters become bytes. Declared and actual encoding must match; a BOM before the prolog breaks parsing.</span></a></li><li><a href="term/xml-namespace-default-namespace/"><span class="path-num">44</span><span class="path-name">XML namespace / default namespace</span><span class="path-text" lang="en" dir="ltr">xmlns:prefix=&quot;IRI&quot; declares a prefix; xmlns=&quot;IRI&quot; without a prefix sets the default for unprefixed names.</span></a></li><li><a href="term/tree-model/"><span class="path-num">45</span><span class="path-name">Tree model</span><span class="path-text" lang="en" dir="ltr">An XML document is a tree: every node has exactly one parent, and links to other documents are just text.</span></a></li><li><a href="term/xpath/"><span class="path-num">46</span><span class="path-name">XPath</span><span class="path-text" lang="en" dir="ltr">A path language for selecting parts of an XML tree.</span></a></li><li><a href="term/schema/"><span class="path-num">47</span><span class="path-name">Schema</span><span class="path-text" lang="en" dir="ltr">A document stating which elements, attributes and values are allowed.</span></a></li><li><a href="term/valid/"><span class="path-num">48</span><span class="path-name">Valid</span><span class="path-text" lang="en" dir="ltr">Well-formed and also conforming to its schema.</span></a></li><li><a href="term/dtd/"><span class="path-num">49</span><span class="path-name">DTD</span><span class="path-text" lang="en" dir="ltr">The old schema language: no datatypes, no namespaces, no ranges or patterns, and not itself XML.</span></a></li><li><a href="term/xsd-xml-schema/"><span class="path-num">50</span><span class="path-name">XSD (XML Schema)</span><span class="path-text" lang="en" dir="ltr">The W3C schema language, written in XML, with datatypes and constraints.</span></a></li><li><a href="term/targetnamespace/"><span class="path-num">51</span><span class="path-name">targetNamespace</span><span class="path-text" lang="en" dir="ltr">The namespace the schema defines; documents must use the same one.</span></a></li><li><a href="term/xsd-built-in-datatype/"><span class="path-num">52</span><span class="path-name">XSD built-in datatype</span><span class="path-text" lang="en" dir="ltr">Standard value types, shared by XML and OWL.</span></a></li><li><a href="term/xs-id-xs-idref/"><span class="path-num">53</span><span class="path-name">xs:ID / xs:IDREF</span><span class="path-text" lang="en" dir="ltr">A unique identifier and a reference to one.</span></a></li><li><a href="term/simpletype/"><span class="path-num">54</span><span class="path-name">simpleType</span><span class="path-text" lang="en" dir="ltr">A user-defined value type made by restricting a built-in one.</span></a></li><li><a href="term/facet/"><span class="path-num">55</span><span class="path-name">Facet</span><span class="path-text" lang="en" dir="ltr">A constraint inside a simpleType: minInclusive, maxInclusive, minExclusive, maxExclusive, length, pattern,…</span></a></li><li><a href="term/pattern-facet/"><span class="path-num">56</span><span class="path-name">Pattern facet</span><span class="path-text" lang="en" dir="ltr">A regular expression the value must match.</span></a></li><li><a href="term/enumeration-facet/"><span class="path-num">57</span><span class="path-name">Enumeration facet</span><span class="path-text" lang="en" dir="ltr">A closed list of allowed values.</span></a></li><li><a href="term/complextype/"><span class="path-num">58</span><span class="path-name">complexType</span><span class="path-text" lang="en" dir="ltr">A type for elements that hold other elements or attributes.</span></a></li><li><a href="term/sequence-choice-all-group/"><span class="path-num">59</span><span class="path-name">sequence / choice / all / group</span><span class="path-text" lang="en" dir="ltr">sequence: all, in order. choice: exactly one. all: all, any order. group: a reusable block.</span></a></li><li><a href="term/occurrence-constraints-minoccurs-maxoccurs-use/"><span class="path-num">60</span><span class="path-name">Occurrence constraints (minOccurs, maxOccurs, use)</span><span class="path-text" lang="en" dir="ltr">How often an element may appear, and whether an attribute is required.</span></a></li><li><a href="term/key-keyref/"><span class="path-num">61</span><span class="path-name">key / keyref</span><span class="path-text" lang="en" dir="ltr">Referential integrity: key values must be unique; keyref values must match an existing key.</span></a></li><li><a href="term/validation-error-cvc/"><span class="path-num">62</span><span class="path-name">Validation error (`cvc-*`)</span><span class="path-text" lang="en" dir="ltr">Validators name the broken rule with a cvc- code.</span></a></li><li><a href="term/schema-validation-in-java/"><span class="path-num">63</span><span class="path-name">Schema validation in Java</span><span class="path-text" lang="en" dir="ltr">javax.xml.validation: SchemaFactory → Schema → Validator.validate().</span></a></li><li><a href="term/dom/"><span class="path-num">64</span><span class="path-name">DOM</span><span class="path-text" lang="en" dir="ltr">Parser that loads the whole document as a tree in memory: random access, high memory.</span></a></li><li><a href="term/sax/"><span class="path-num">65</span><span class="path-name">SAX</span><span class="path-text" lang="en" dir="ltr">Event-based single-pass parser: almost no memory, but no going back.</span></a></li><li><a href="term/stax/"><span class="path-num">66</span><span class="path-name">StAX</span><span class="path-text" lang="en" dir="ltr">Pull-based streaming parser: low memory, can stop early.</span></a></li><li><a href="term/jaxb/"><span class="path-num">67</span><span class="path-name">JAXB</span><span class="path-text" lang="en" dir="ltr">Maps XML to Java objects and back.</span></a></li><li><a href="term/xquery/"><span class="path-num">68</span><span class="path-name">XQuery</span><span class="path-text" lang="en" dir="ltr">Query language over XML that can join documents and build new XML.</span></a></li><li><a href="term/xslt/"><span class="path-num">69</span><span class="path-name">XSLT</span><span class="path-text" lang="en" dir="ltr">Language for transforming XML into other XML or text.</span></a></li></ol>
+      <nav class="pager" aria-label="Topics">
+        <a class="pager-prev" href="topic/2/"><span>Previous topic</span>IRIs and namespaces</a>
+        <a class="pager-next" href="topic/4/"><span>Next topic</span>RDF and SPARQL</a>
+      </nav>
+    </section></main>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <footer class="footer">
+    <p class="footer-love">Made with lots of <span class="heart" aria-label="love" role="img">♥</span> for Semantic Web lovers.</p>
+    <p class="footer-links">
+      <a href="#/about">About &amp; privacy</a>
+      <a href="https://github.com/mohammad007kh/semantic-web-dictionary/issues" rel="noopener">Report a mistake</a>
+      <a href="https://github.com/mohammad007kh/semantic-web-dictionary" rel="noopener">Source</a>
+    </p>
+    <p class="footer-note">No cookies, no tracking. Your language and theme choices are saved only in this browser.</p>
+  </footer>
+
+  <noscript><p class="noscript">This dictionary needs JavaScript to search.</p></noscript>
+  <script src="js/terms-data.js"></script>
+  <script src="js/i18n/names.js"></script>
+  <script src="js/visuals-data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/format.js"></script>
+  <script src="js/diagram.js"></script>
+  <script src="js/prefs.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -309,7 +309,7 @@ window.SW_DATA = {
     19
    ],
    "meaning": "A guarantee that the reasoner always answers in finite time.",
-   "example": "\"Choosing DL is an engineering decision: HermiT and Pellet return a guaranteed result only within the DL limits.\""
+   "example": "Staying inside description logic is a design choice: reasoners such as HermiT and Pellet only guarantee an answer for ontologies that keep to its limits."
   },
   {
    "id": 21,
@@ -1466,7 +1466,7 @@ window.SW_DATA = {
     106
    ],
    "meaning": "Domain and range never reject data; they add types. A mistake shows only if disjointness makes the added type impossible.",
-   "example": ":TC_009 :Contain :Nisin makes TC_009 a Product (inferred!). It is caught only because Person and Product are disjoint."
+   "example": ":TC_009 :Contain :Nisin makes TC_009 a Product (inferred). It is caught only because Person and Product are disjoint."
   },
   {
    "id": 108,
@@ -2389,7 +2389,7 @@ window.SW_DATA = {
     20
    ],
    "meaning": "OWL 2 DL reasoning is decidable but 2NEXPTIME in the worst case; optimisations make it fast in practice.",
-   "example": "\"Seconds for thousands of individuals\" in practice."
+   "example": "Despite the worst case, a reasoner typically classifies an ontology with thousands of individuals in a few seconds."
   },
   {
    "id": 175,
@@ -2793,7 +2793,7 @@ window.SW_DATA = {
     177
    ],
    "meaning": "W3C Rule Interchange Format; on the rule layer next to SWRL.",
-   "example": "Stack: \"Rules: SWRL, RIF\"."
+   "example": "RIF sits on the rule layer of the stack, next to SWRL."
   },
   {
    "id": 206,
@@ -2809,7 +2809,7 @@ window.SW_DATA = {
     171
    ],
    "meaning": "Running OWL 2 RL as rules to precompute all inferences; scales to very large data.",
-   "example": "The \"millions of products\" scenario."
+   "example": "Useful when a catalogue grows to millions of products and every inference should be computed ahead of time."
   },
   {
    "id": 207,

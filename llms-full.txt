@@ -1,0 +1,2628 @@
+# Semantic Web Dictionary: full text (English)
+
+> 258 Semantic Web terms in learning order. Licence: CC BY 4.0 (Semantic Web Dictionary by Mohammad Khoddami, https://mohammad007kh.github.io/semantic-web-dictionary/). The illustrative allergy example scenario is not covered by the licence.
+
+## 1. Core ideas
+
+What the Semantic Web is for, and the building blocks every later term uses.
+
+### Data
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/data/
+
+**Meaning:** Raw facts with no context or meaning.
+
+**Example:** The bare words Nisin, Milk, Cheese.
+
+
+### Information
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/information/
+
+**Meaning:** Data organised and given context, usually a statement that links two things.
+
+**Example:** EAN_00004 Contain Nisin. Cheese contains Nisin.
+
+**Learn first:** Data
+
+### Knowledge
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/knowledge/
+
+**Meaning:** Information connected by relationships and rules, so a machine can reason with it.
+
+**Example:** If Nisin may cause allergies, cheese containing Nisin may be risky for allergic people. The decision it leads to: PersonAtRisk(TC_001).
+
+**Learn first:** Information
+
+### Inference
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/inference/
+
+**Meaning:** Producing a statement that was never written down from statements that were.
+
+**Example:** From TC_001 hasAllergy Lactose, TC_001 ChooseProduct EAN_00004, EAN_00004 Contain Nisin and Nisin Triggers Lactose the system concludes TC_001 Effected_Allergen Nisin and PersonAtRisk(TC_001). Nobody typed those two lines.
+
+**Learn first:** Knowledge
+
+### Document Web
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/document-web/
+
+**Meaning:** The traditional Web: pages joined by unnamed hyperlinks, meaning stays in the reader's head, access is by keyword search.
+
+**Example:** Searching "Nisin" works by text matching, but "products risky for a lactose allergy" fails because the word lactose is not on the label.
+
+
+### Semantic Web (Data Web)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/semantic-web-data-web/
+
+**Meaning:** An extension of the Web where information carries meaning machines can process: resources and named relations instead of pages and hyperlinks (Berners-Lee, Hendler and Lassila, 2001).
+
+**Example:** The link is a relation with a defined meaning (Triggers), so the system can say Eti Chocolate is risky for a lactose-allergic user because Nisin Triggers Lactose.
+
+**Learn first:** Document Web, Knowledge
+
+### Machine-readable
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/machine-readable/
+
+**Meaning:** A machine can parse the syntax and see the fields, but does not know what they mean or how they relate.
+
+**Example:** {"additive":"Nisin"} in JSON, CSV or XML.
+
+
+### Machine-understandable
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/machine-understandable/
+
+**Meaning:** Data in a model with formal semantics (RDF, OWL), so a machine can infer types, restrictions and conclusions.
+
+**Example:** Nisin Triggers Lactose .
+
+**Learn first:** Machine-readable
+
+### Ontology
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/ontology/
+
+**Meaning:** A formal, explicit and shared model of a domain: what exists, how things relate, what we know about them (Gruber).
+
+**Example:** Formal: Adult ⊑ Person, read "every Adult is a Person". Shared: Allergen means the same thing to every application that uses the ontology.
+
+**Learn first:** Machine-understandable, Knowledge
+
+### Class
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/class/
+
+**Meaning:** A set of individuals; a category.
+
+**Example:** Person, Product, FoodAdditives, Allergy. University example: Student, Course, Instructor.
+
+**Learn first:** Ontology
+
+### Individual
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/individual/
+
+**Meaning:** One concrete object; a member of classes.
+
+**Example:** TC_001, EAN_00004, Nisin, Lactose. University example: SW501, Ali.
+
+**Learn first:** Class
+
+### Property
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/property/
+
+**Meaning:** A named relation. An object property links two individuals; a datatype (data) property links an individual to a value.
+
+**Example:** Object: Contain, Triggers, hasAllergy, ChooseProduct. Data: hasAge, hasWeight, hasHeight, hasBMI, hasName.
+
+**Learn first:** Individual
+
+### Axiom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/axiom/
+
+**Meaning:** A statement taken to be true; the unit an ontology is made of.
+
+**Example:** Adult ⊑ Person; the disjointness of the four top classes. University: Student ⊓ Instructor = ∅.
+
+**Learn first:** Class, Property
+
+### Term list
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/term-list/
+
+**Meaning:** Names only, no structure.
+
+**Example:** A list of additive names: nisin, lactose, and so on.
+
+
+### Taxonomy
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/taxonomy/
+
+**Meaning:** Names arranged in a sub/super hierarchy.
+
+**Example:** Additive → preservative → Nisin.
+
+**Learn first:** Term list
+
+### Thesaurus
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/thesaurus/
+
+**Meaning:** A taxonomy plus synonyms and related terms.
+
+**Example:** Casein ≈ milk protein.
+
+**Learn first:** Taxonomy
+
+### Semantic spectrum
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/semantic-spectrum/
+
+**Meaning:** The scale of growing meaning: term list → taxonomy → thesaurus → ontology (restrictions, logic, inference).
+
+**Example:** Top of the scale: "A product containing Nisin is risky for someone with a lactose allergy."
+
+**Learn first:** Thesaurus, Ontology
+
+### Knowledge representation
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/knowledge-representation/
+
+**Meaning:** Ways of writing knowledge for machines: relational tables, concept maps, frames, description logic, rules.
+
+**Example:** Comparison: tables are fast but cannot infer; concept maps have no formal semantics; a common approach models structure in OWL and computation and chaining in SWRL.
+
+**Learn first:** Ontology
+
+### Description logic (DL)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/description-logic-dl/
+
+**Meaning:** The family of logics under OWL: classes, properties and individuals with exact meaning, kept weak enough that reasoning stays decidable.
+
+**Example:** Adult ⊑ Person and Student ⊓ Instructor = ∅ are DL axioms. Limit: no arithmetic.
+
+**Learn first:** Knowledge representation, Axiom
+
+### Decidability
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/decidability/
+
+**Meaning:** A guarantee that the reasoner always answers in finite time.
+
+**Example:** Staying inside description logic is a design choice: reasoners such as HermiT and Pellet only guarantee an answer for ontologies that keep to its limits.
+
+**Learn first:** Description logic (DL)
+
+### Semantic Web stack (layer cake)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/semantic-web-stack-layer-cake/
+
+**Meaning:** The map of layers, each resting on the one below: IRI + Unicode → syntax (XML, Turtle, JSON-LD) → RDF → RDFS → OWL → rules (SWRL, RIF) and queries (SPARQL, SQWRL) → unifying logic and reasoner → proof → trust. Every topic in this dictionary is one of these layers.
+
+**Example:** Project map: IRI http://example.org/AllergyOntology#; XML = ALLERGY_FINDER.owl in RDF/XML; RDF/RDFS = triples, subClassOf, domain/range; OWL = classes, disjointness, restrictions; rules = S1 to S7; queries = SQWRL.
+
+**Learn first:** Semantic Web (Data Web)
+
+### Proof (layer)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/proof-layer/
+
+**Meaning:** Being able to show how a conclusion was reached. Compulsory in health and food.
+
+**Example:** "TC_001 is at risk, because of S6 + S7." The service report's rules field lists S3_LactoseNisin, S6_GenericAllergen, S7_RiskClass.
+
+**Learn first:** Inference, Semantic Web stack (layer cake)
+
+### Trust (layer)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/trust-layer/
+
+**Meaning:** Whether a data source can be relied on: signatures, provenance, policy.
+
+**Example:** "Which source reported this risk?" answered by named graphs for the market, health and patient sources.
+
+**Learn first:** Proof (layer)
+
+## 2. IRIs and namespaces
+
+Every resource gets a global name; shared names are what let data merge.
+
+### Resource
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/resource/
+
+**Meaning:** Anything we want to say something about: a person, product, additive, class or property.
+
+**Example:** TC_001, EAN_00004, Nisin, Lactose, Person, Contain.
+
+**Learn first:** Individual, Class, Property
+
+### Unicode
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/unicode/
+
+**Meaning:** The character standard at the base of the stack, so labels can be in any script.
+
+**Example:** Labels may be Turkish ("Soya lesitini"), while local names stay ASCII (Soy_Lecitin).
+
+
+### IRI
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/iri/
+
+**Meaning:** Internationalized Resource Identifier: a global, unique name for a resource. It does not have to be an address you can open. Two sources that use the same IRI merge by themselves.
+
+**Example:** http://example.org/AllergyOntology#Nisin
+
+**Learn first:** Resource, Unicode
+
+### URI / URL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/uri-url/
+
+**Meaning:** URI is the ASCII-only form of identifier; a URL is an identifier that is also a location you can fetch. An IRI need not be a URL.
+
+**Example:** http://example.org/AllergyOntology names the ontology; it is an identifier, not a page you must be able to open.
+
+**Learn first:** IRI
+
+### Namespace
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/namespace/
+
+**Meaning:** A shared IRI start that groups the names of one vocabulary.
+
+**Example:** Namespace http://example.org/AllergyOntology# (with #). A missing # in Java's NS constant makes every IRI wrong with no error.
+
+**Learn first:** IRI
+
+### Local name
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/local-name/
+
+**Meaning:** The part of an IRI after the namespace; meaningful only inside that namespace.
+
+**Example:** Nisin in ...AllergyOntology#Nisin.
+
+**Learn first:** Namespace
+
+### Prefix
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/prefix/
+
+**Meaning:** A short alias for a namespace, written prefix:localname. The IRI carries the meaning, not the prefix.
+
+**Example:** @prefix : `<http://example.org/AllergyOntology#>` . The OWL header declares rdf:, rdfs:, owl:, xsd:, swrl:.
+
+**Learn first:** Namespace
+
+### Ontology IRI / Version IRI
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/ontology-iri-version-iri/
+
+**Meaning:** The name of the ontology document itself (no #), plus an optional version name. Fix it at the start: changing it later moves every name and breaks the rules.
+
+**Example:** Ontology IRI http://example.org/AllergyOntology; Version IRI http://example.org/AllergyOntology/1.1.
+
+**Learn first:** IRI, Ontology
+
+## 3. XML and XML Schema
+
+How data travels as text, and how a schema checks it.
+
+### XML
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xml/
+
+**Meaning:** A text format that marks data up with tags. No fixed tag set; it carries structure, not meaning.
+
+**Example:** `<product ean="EAN_00004"><name>`Eti Chocolate`</name><additives><additive>`Nisin`</additive></additives></product>`
+
+**Learn first:** Machine-readable
+
+### Element
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/element/
+
+**Meaning:** A tagged unit: start tag, content, end tag.
+
+**Example:** `<name>`Dardanel Ton`</name>`
+
+**Learn first:** XML
+
+### Attribute
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/attribute/
+
+**Meaning:** A name="value" pair in a start tag. Cannot repeat or hold structure. Rule of thumb: identity and metadata as attributes, field data as elements.
+
+**Example:** ean="EAN_00003", unit="kg". A person can have several allergies, so allergy must be an element.
+
+**Learn first:** Element
+
+### Root element
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/root-element/
+
+**Meaning:** The single outermost element.
+
+**Example:** `<products count="4">`
+
+**Learn first:** Element
+
+### Prolog (XML declaration)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/prolog-xml-declaration/
+
+**Meaning:** The first line, stating version and encoding.
+
+**Example:** `<?xml version="1.0" encoding="UTF-8"?>`
+
+**Learn first:** XML
+
+### Comment
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/comment/
+
+**Meaning:** Text the parser ignores.
+
+**Example:** `<!-- Product catalogue of the allergy project -->`
+
+**Learn first:** XML
+
+### PCDATA (text content)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/pcdata-text-content/
+
+**Meaning:** Parsed character data: the text inside an element.
+
+**Example:** "Dardanel Ton" inside `<name>`.
+
+**Learn first:** Element
+
+### Empty element
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/empty-element/
+
+**Meaning:** An element with no content, closed in one tag.
+
+**Example:** `<additive ref="Casein"/>`
+
+**Learn first:** Element
+
+### Well-formed
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/well-formed/
+
+**Meaning:** Follows XML's syntax rules: one root, every tag closed, correct nesting, case-sensitive names, quoted attribute values. No parser reads anything less.
+
+**Example:** Broken: `<product ean=EAN_00004>` (no quotes); `<Name>`Eti`</name>` (case mismatch); `</additives></additive>` (wrong nesting).
+
+**Learn first:** Root element, Attribute
+
+### Entity reference
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/entity-reference/
+
+**Meaning:** An escape code for a special character: `&lt;` `&gt;` `&amp;` `&quot;` `&apos;`.
+
+**Example:** `<ingredients>Contains milk &amp; cocoa</ingredients>`
+
+**Learn first:** XML
+
+### CDATA section
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/cdata-section/
+
+**Meaning:** A block the parser leaves uninterpreted, so `<` and `&` can appear raw.
+
+**Example:** `<label><![CDATA[ E322 (soya lesitini) < 0.5% ]]></label>`
+
+**Learn first:** XML
+
+### Encoding (UTF-8, BOM)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/encoding-utf-8-bom/
+
+**Meaning:** How characters become bytes. Declared and actual encoding must match; a BOM before the prolog breaks parsing.
+
+**Example:** UTF-8 with BOM gives "Content is not allowed in prolog"; Ülker turns into garbage when saved as ISO-8859-9.
+
+**Learn first:** Unicode, Prolog (XML declaration)
+
+### XML namespace / default namespace
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xml-namespace-default-namespace/
+
+**Meaning:** xmlns:prefix="IRI" declares a prefix; xmlns="IRI" without a prefix sets the default for unprefixed names.
+
+**Example:** xmlns:cat="http://example.org/catalog#" and xmlns:med="http://example.org/medical#" in one document; the OWL file's xmlns="http://example.org/AllergyOntology#".
+
+**Learn first:** Namespace, Prefix, Element
+
+### Tree model
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/tree-model/
+
+**Meaning:** An XML document is a tree: every node has exactly one parent, and links to other documents are just text.
+
+**Example:** products → product @ean=EAN_00003 → additive @ref=Casein. The tree cannot say which allergy Casein triggers.
+
+**Learn first:** Element
+
+### XPath
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xpath/
+
+**Meaning:** A path language for selecting parts of an XML tree.
+
+**Example:** //product[additive/@ref='Nisin']/name gives the names of products containing Nisin; //person[age>=18]/name gives adults. XPath finds only what is written, so "who is at risk" is out of reach.
+
+**Learn first:** Tree model
+
+### Schema
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/schema/
+
+**Meaning:** A document stating which elements, attributes and values are allowed.
+
+**Example:** allergy.xsd for products.xml.
+
+**Learn first:** XML
+
+### Valid
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/valid/
+
+**Meaning:** Well-formed and also conforming to its schema.
+
+**Example:** age="abc" is well-formed but not valid (int expected).
+
+**Learn first:** Well-formed, Schema
+
+### DTD
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/dtd/
+
+**Meaning:** The old schema language: no datatypes, no namespaces, no ranges or patterns, and not itself XML.
+
+**Example:** `<!ELEMENT product (name, additive*)>` and `<!ATTLIST product ean ID #REQUIRED>`; age could still be "abc".
+
+**Learn first:** Schema
+
+### XSD (XML Schema)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xsd-xml-schema/
+
+**Meaning:** The W3C schema language, written in XML, with datatypes and constraints.
+
+**Example:** `<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" ...>`
+
+**Learn first:** Schema, XML namespace / default namespace
+
+### targetNamespace
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/targetnamespace/
+
+**Meaning:** The namespace the schema defines; documents must use the same one.
+
+**Example:** targetNamespace="http://example.org/allergy/catalog"
+
+**Learn first:** XSD (XML Schema)
+
+### XSD built-in datatype
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xsd-built-in-datatype/
+
+**Meaning:** Standard value types, shared by XML and OWL.
+
+**Example:** xs:string "Eti Chocolate", xs:int 38, xs:double 67.5, xs:boolean true, xs:date 2026-09-08. OWL reuses them: rdfs:range xsd:double.
+
+**Learn first:** XSD (XML Schema)
+
+### xs:ID / xs:IDREF
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xs-id-xs-idref/
+
+**Meaning:** A unique identifier and a reference to one.
+
+**Example:** Barcode EAN_00004 as ID; an additive's ref as IDREF.
+
+**Learn first:** XSD built-in datatype
+
+### simpleType
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/simpletype/
+
+**Meaning:** A user-defined value type made by restricting a built-in one.
+
+**Example:** AgeType based on xs:int.
+
+**Learn first:** XSD built-in datatype
+
+### Facet
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/facet/
+
+**Meaning:** A constraint inside a simpleType: minInclusive, maxInclusive, minExclusive, maxExclusive, length, pattern, enumeration, fractionDigits.
+
+**Example:** AgeType: minInclusive 0, maxInclusive 120. WeightType: minExclusive 0, maxInclusive 400.
+
+**Learn first:** simpleType
+
+### Pattern facet
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/pattern-facet/
+
+**Meaning:** A regular expression the value must match.
+
+**Example:** EanType EAN_[0-9]{5}: EAN_00004 valid; EAN_4 and ean_00004 rejected. TcType TC_[0-9]{3}.
+
+**Learn first:** Facet
+
+### Enumeration facet
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/enumeration-facet/
+
+**Meaning:** A closed list of allowed values.
+
+**Example:** AllergyType: Lactose, Gluten, Egg, Fish. Anything else is an error.
+
+**Learn first:** Facet
+
+### complexType
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/complextype/
+
+**Meaning:** A type for elements that hold other elements or attributes.
+
+**Example:** ProductType: name, then additives, plus a required ean attribute of EanType.
+
+**Learn first:** Attribute, simpleType
+
+### sequence / choice / all / group
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sequence-choice-all-group/
+
+**Meaning:** sequence: all, in order. choice: exactly one. all: all, any order. group: a reusable block.
+
+**Example:** sequence: name then additive list; choice: ean or internalCode; all: weight, height, age; group: the measurement block. The order error "'name' expected" appears only with sequence.
+
+**Learn first:** complexType
+
+### Occurrence constraints (minOccurs, maxOccurs, use)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/occurrence-constraints-minoccurs-maxoccurs-use/
+
+**Meaning:** How often an element may appear, and whether an attribute is required.
+
+**Example:** additive minOccurs="0" maxOccurs="unbounded": a product with no declared additive is still valid. ean use="required".
+
+**Learn first:** complexType
+
+### key / keyref
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/key-keyref/
+
+**Meaning:** Referential integrity: key values must be unique; keyref values must match an existing key.
+
+**Example:** additiveKey on additives/additive/@id and additiveRef on products/product/additive/@ref catch the typo ref="Nisiin".
+
+**Learn first:** XSD (XML Schema), XPath
+
+### Validation error (`cvc-*`)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/validation-error-cvc/
+
+**Meaning:** Validators name the broken rule with a cvc- code.
+
+**Example:** cvc-pattern-valid: 'EAN_4' is not facet-valid with respect to pattern 'EAN_[0-9]{5}'. cvc-complex-type.4: Attribute 'ean' must appear on element 'product'.
+
+**Learn first:** Valid
+
+### Schema validation in Java
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/schema-validation-in-java/
+
+**Meaning:** javax.xml.validation: SchemaFactory → Schema → Validator.validate().
+
+**Example:** Validate.java prints "products.xml VALID" or the error.
+
+**Learn first:** XSD (XML Schema)
+
+### DOM
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/dom/
+
+**Meaning:** Parser that loads the whole document as a tree in memory: random access, high memory.
+
+**Example:** Reading products.xml prints EAN_00004 Contain Nisin and the rest, already in triple form.
+
+**Learn first:** Tree model
+
+### SAX
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sax/
+
+**Meaning:** Event-based single-pass parser: almost no memory, but no going back.
+
+**Example:** Scanning a 500 MB market_dump.xml with constant memory.
+
+**Learn first:** XML
+
+### StAX
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/stax/
+
+**Meaning:** Pull-based streaming parser: low memory, can stop early.
+
+**Example:** Partial reading with early exit.
+
+**Learn first:** XML
+
+### JAXB
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/jaxb/
+
+**Meaning:** Maps XML to Java objects and back.
+
+**Example:** Binding to Product and Person classes.
+
+**Learn first:** XML
+
+### XQuery
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xquery/
+
+**Meaning:** Query language over XML that can join documents and build new XML.
+
+**Example:** The risk report joining persons.xml, products.xml and additives.xml gives `<risk tc="TC_001" ean="EAN_00004" additive="Nisin"/>`. Later one SWRL rule (S6) does the same.
+
+**Learn first:** XPath
+
+### XSLT
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/xslt/
+
+**Meaning:** Language for transforming XML into other XML or text.
+
+**Example:** A template that turns `<product>` into `<owl:NamedIndividual rdf:about="#EAN_00004">` with Contain rdf:resource lines.
+
+**Learn first:** XPath
+
+## 4. RDF and SPARQL
+
+Everything becomes a triple, triples form a graph, and SPARQL asks questions of the graph.
+
+### RDF
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdf/
+
+**Meaning:** Resource Description Framework: a data model that states relations between resources as triples. A model, not a syntax. As a graph it has no order and no duplicates, and merging is free.
+
+**Example:** The allergy data rebuilt as a graph instead of an XML tree.
+
+**Learn first:** Resource, IRI
+
+### Triple (statement)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/triple-statement/
+
+**Meaning:** One fact made of subject, predicate and object.
+
+**Example:** :EAN_00004 :Contain :Nisin .
+
+**Learn first:** RDF
+
+### Subject
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/subject/
+
+**Meaning:** What the triple is about: an IRI or a blank node.
+
+**Example:** :EAN_00004
+
+**Learn first:** Triple (statement)
+
+### Predicate
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/predicate/
+
+**Meaning:** The relation: always an IRI.
+
+**Example:** :Contain
+
+**Learn first:** Triple (statement)
+
+### Object
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/object/
+
+**Meaning:** The value: an IRI, a blank node or a literal.
+
+**Example:** :Nisin or "Eti Chocolate"
+
+**Learn first:** Triple (statement)
+
+### Literal
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/literal/
+
+**Meaning:** A data value. It can never be a subject.
+
+**Example:** "67.5"^^xsd:double
+
+**Learn first:** Object
+
+### Typed literal (datatype)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/typed-literal-datatype/
+
+**Meaning:** A literal tagged with its XSD type. Untyped, it is a string, and numeric rules silently do nothing.
+
+**Example:** "38"^^xsd:int works in rule S5; plain "38" is a string and S5 produces nothing. The most frequently lost mark.
+
+**Learn first:** Literal, XSD built-in datatype
+
+### Language tag
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/language-tag/
+
+**Meaning:** Marks the language of a string.
+
+**Example:** "Riskli Kisi"@tr, "Person At Risk"@en
+
+**Learn first:** Literal
+
+### Blank node
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/blank-node/
+
+**Meaning:** A node with no global name, local to one file. Cannot be referenced from outside or matched on merge. OWL restrictions are written as blank nodes.
+
+**Example:** :EAN_00004 :hasIngredient [ :additive :Nisin ; :amountMg "12.5"^^xsd:double ] .
+
+**Learn first:** Subject, Object
+
+### rdf:type (written a)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdf-type-written-a/
+
+**Meaning:** States that a resource is a member of a class.
+
+**Example:** :Nisin a :FoodAdditives .
+
+**Learn first:** Triple (statement), Class, Individual
+
+### RDF graph
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdf-graph/
+
+**Meaning:** Triples joined through shared nodes; following the paths produces new knowledge.
+
+**Example:** TC_001 hasAllergy Lactose; TC_001 ChooseProduct EAN_00004; EAN_00004 Contain Nisin; Nisin Triggers Lactose. Lactose is reached by two paths: that shared node is what makes the risk inferable.
+
+**Learn first:** Triple (statement)
+
+### Graph merging
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/graph-merging/
+
+**Meaning:** Two graphs using the same IRIs combine automatically: no mapping table, no ETL, no JOIN.
+
+**Example:** Supermarket: :EAN_00004 :Contain :Nisin . Health source: :Nisin :Triggers :Lactose .
+
+**Learn first:** RDF graph, IRI
+
+### Open World Assumption (OWA)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/open-world-assumption-owa/
+
+**Meaning:** What is not stated is unknown, not false.
+
+**Example:** EAN_00001 Contain Alginic_Acid does not mean it contains only Alginic_Acid. Ascorbic_Acid has no Triggers triple: unknown, not "triggers nothing".
+
+**Learn first:** Triple (statement)
+
+### Closed World Assumption (CWA)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/closed-world-assumption-cwa/
+
+**Meaning:** What is not stated is false. Databases and XSD validation work this way; OWL does not, though a query can (SQWRL set difference).
+
+**Example:** XSD enumeration rejects any allergy outside Lactose, Gluten, Egg, Fish. In XML a missing triggers value is just a gap; in OWL it means unknown.
+
+**Learn first:** Open World Assumption (OWA)
+
+### Serialisation
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/serialisation/
+
+**Meaning:** A concrete text syntax for writing a graph. One graph, many serialisations.
+
+**Example:** The same triple in Turtle, N-Triples and RDF/XML.
+
+**Learn first:** RDF graph
+
+### Turtle
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/turtle/
+
+**Meaning:** Compact readable RDF syntax. ; continues the same subject, , continues the same predicate.
+
+**Example:** :EAN_00004 a :Product ; :Contain :Nisin , :Soy_Lecitin .
+
+**Learn first:** Serialisation, Prefix
+
+### N-Triples
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/n-triples/
+
+**Meaning:** One full triple per line, full IRIs, no prefixes.
+
+**Example:** `<http://example.org/AllergyOntology#Nisin>` `<...#Triggers>` `<...#Lactose>` .
+
+**Learn first:** Serialisation
+
+### RDF/XML
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdf-xml/
+
+**Meaning:** RDF written as XML. rdf:about = subject IRI, rdf:resource = object IRI, rdf:datatype = typed literal. The project's file format.
+
+**Example:** `<owl:NamedIndividual rdf:about="#TC_001">` `<hasAllergy rdf:resource="#Lactose"/>` `<hasAge rdf:datatype="&xsd;int">`38`</hasAge>`
+
+**Learn first:** Serialisation, XML namespace / default namespace
+
+### JSON-LD
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/json-ld/
+
+**Meaning:** RDF written as JSON.
+
+**Example:** On the syntax layer of the stack; Hydra + JSON-LD named as the common modern route for services.
+
+**Learn first:** Serialisation
+
+### Named graph / N-Quads
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/named-graph-n-quads/
+
+**Meaning:** A fourth element naming the graph (source) a triple belongs to.
+
+**Example:** :Nisin :Triggers :Lactose `<http://example.org/graph/health>` .
+
+**Learn first:** RDF graph
+
+### Provenance
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/provenance/
+
+**Meaning:** Where a piece of knowledge came from.
+
+**Example:** "Which source reported this risk?": market, health or patient graph.
+
+**Learn first:** Named graph / N-Quads
+
+### SPARQL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sparql/
+
+**Meaning:** The W3C query language for RDF graphs.
+
+**Example:** SELECT ?u ?f WHERE { ?u :Contain ?f . ?f :Triggers :Lactose . }
+
+**Learn first:** RDF graph
+
+### Graph pattern and variable
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/graph-pattern-and-variable/
+
+**Meaning:** The WHERE block: triples containing ?variables, matched against the graph; each match is one row.
+
+**Example:** ?product a :Product ; :hasProductName ?name . ORDER BY ?name
+
+**Learn first:** SPARQL
+
+### Chaining query
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/chaining-query/
+
+**Meaning:** A pattern that joins several triples through shared variables.
+
+**Example:** Risky choices: ?person hasAllergy ?allergy and ChooseProduct ?product; ?product Contain ?additive; ?additive Triggers ?allergy. Rows: TC_001 EAN_00004 Nisin Lactose; TC_003 EAN_00003 Sodium_Ascorbite Fish. It is the body of rule S6.
+
+**Learn first:** Graph pattern and variable
+
+### FILTER
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/filter/
+
+**Meaning:** A condition on variable values.
+
+**Example:** FILTER (?y >= 18) for adults.
+
+**Learn first:** Graph pattern and variable
+
+### OPTIONAL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/optional/
+
+**Meaning:** Keeps the row when part of the pattern is missing: the open-world-friendly way to query.
+
+**Example:** List additives, with their rdfs:label if they have one.
+
+**Learn first:** Graph pattern and variable, Open World Assumption (OWA)
+
+### ASK
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/ask/
+
+**Meaning:** A yes/no query.
+
+**Example:** ASK { :TC_001 :ChooseProduct ?u . ?u :Contain :Nisin . } → true
+
+**Learn first:** Graph pattern and variable
+
+### CONSTRUCT
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/construct/
+
+**Meaning:** Returns new triples as a separate graph; does not write them into the ontology.
+
+**Example:** CONSTRUCT { ?p :Effected_Allergen ?f } WHERE { ... }: the closest SPARQL gets to a SWRL rule. SPARQL asks, SWRL writes.
+
+**Learn first:** Graph pattern and variable
+
+### Jena / RDF4J
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/jena-rdf4j/
+
+**Meaning:** Java libraries that work at the RDF/triple level.
+
+**Example:** m.read("ALLERGY_FIXED.owl"); m.listStatements(null, contain, null). Writing one OWL restriction in Jena takes 6 to 8 triples plus blank nodes.
+
+**Learn first:** RDF, SPARQL
+
+## 5. RDFS
+
+Classes, hierarchies, domains and ranges, and the first real inferences.
+
+### RDFS (RDF Schema)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdfs-rdf-schema/
+
+**Meaning:** Gives triples a vocabulary: class and property hierarchies, domains, ranges, and a small set of inferences.
+
+**Example:** RDF gives the triples; RDFS says Adult is a kind of Person.
+
+**Learn first:** RDF, Class
+
+### rdfs:Class
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdfs-class/
+
+**Meaning:** Declares a class.
+
+**Example:** :Person a rdfs:Class .
+
+**Learn first:** RDFS (RDF Schema)
+
+### rdfs:subClassOf
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdfs-subclassof/
+
+**Meaning:** Every member of the subclass is a member of the superclass.
+
+**Example:** :Adult rdfs:subClassOf :Person . Given Adult(TC_001), Person(TC_001) holds automatically.
+
+**Learn first:** rdfs:Class
+
+### Class hierarchy
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/class-hierarchy/
+
+**Meaning:** The tree of classes.
+
+**Example:** Person ├ Adult └ PersonAtRisk
+
+**Learn first:** rdfs:subClassOf
+
+### rdf:Property
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdf-property/
+
+**Meaning:** Declares a property.
+
+**Example:** :Effected_Allergen a rdf:Property .
+
+**Learn first:** RDFS (RDF Schema), Property
+
+### rdfs:subPropertyOf
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdfs-subpropertyof/
+
+**Meaning:** Every pair linked by the sub-property is also linked by the super-property.
+
+**Example:** :Fish_Allergen rdfs:subPropertyOf :Effected_Allergen . S1 writes TC_003 Fish_Allergen Sodium_Ascorbite, so TC_003 Effected_Allergen Sodium_Ascorbite follows, and S7 only has to look at the super-property.
+
+**Learn first:** rdf:Property
+
+### rdfs:domain
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdfs-domain/
+
+**Meaning:** The subject of this property is inferred to be in this class.
+
+**Example:** :Contain rdfs:domain :Product .
+
+**Learn first:** rdf:Property, rdfs:Class
+
+### rdfs:range
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdfs-range/
+
+**Meaning:** The object of this property is inferred to be in this class or datatype.
+
+**Example:** :Contain rdfs:range :FoodAdditives . :hasAge rdfs:range xsd:int .
+
+**Learn first:** rdf:Property
+
+### Domain/range infer, they do not constrain
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/domain-range-infer-they-do-not-constrain/
+
+**Meaning:** Domain and range never reject data; they add types. A mistake shows only if disjointness makes the added type impossible.
+
+**Example:** :TC_009 :Contain :Nisin makes TC_009 a Product (inferred). It is caught only because Person and Product are disjoint.
+
+**Learn first:** rdfs:domain, rdfs:range
+
+### Entailment
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/entailment/
+
+**Meaning:** O entails A (O ⊨ A) when A is true in every situation where O is true. Reasoners produce necessary consequences, not likely ones.
+
+**Example:** Adult ⊑ Person and Adult(TC_001) entail Person(TC_001).
+
+**Learn first:** Inference, Axiom
+
+### RDFS entailment rules
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rdfs-entailment-rules/
+
+**Meaning:** Four basic rules: domain → subject's type; range → object's type; subClassOf → superclass membership; subPropertyOf → super-property triple.
+
+**Example:** Given :EAN_00004 :Contain :Nisin, domain gives EAN_00004 a Product and range gives Nisin a FoodAdditives. None of it is in the file.
+
+**Learn first:** rdfs:subClassOf, rdfs:subPropertyOf, rdfs:domain, rdfs:range, Entailment
+
+### Annotation (rdfs:label, rdfs:comment)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/annotation-rdfs-label-rdfs-comment/
+
+**Meaning:** Human-facing text on a resource. Does not affect inference.
+
+**Example:** :PersonAtRisk rdfs:label "Person At Risk"@en , "Riskli Kisi"@tr ; rdfs:comment "A person whose chosen product contains an additive that triggers their allergy."@en .
+
+**Learn first:** Language tag
+
+### Limits of RDFS
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/limits-of-rdfs/
+
+**Meaning:** RDFS cannot state disjointness, cardinality, restrictions or arithmetic, and cannot check consistency.
+
+**Example:** "Person and Product must be disjoint", "every product contains at least one additive", "compute BMI": none possible in RDFS.
+
+**Learn first:** RDFS (RDF Schema)
+
+## 6. OWL basics
+
+OWL adds logic on top of RDFS: individuals, identity and property characteristics.
+
+### OWL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl/
+
+**Meaning:** Web Ontology Language: a W3C standard based on description logic. It defines classes through conditions instead of just naming them, and keeps decidability.
+
+**Example:** Over RDFS it adds disjointWith, equivalentClass, restrictions, cardinality, property characteristics, sameAs/differentFrom.
+
+**Learn first:** Limits of RDFS, Description logic (DL)
+
+### Declaration
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/declaration/
+
+**Meaning:** Stating that an entity exists and what kind it is.
+
+**Example:** `<owl:Class rdf:about="#Person"/>`; `<owl:NamedIndividual rdf:about="#Nisin">`
+
+**Learn first:** OWL
+
+### owl:Thing / owl:Nothing
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-thing-owl-nothing/
+
+**Meaning:** The top class (everything) and the bottom class (nothing). An individual that lands under Nothing signals a contradiction.
+
+**Example:** Protégé's class tree starts at owl:Thing; "same individual in disjoint classes" shows up as an individual under Nothing.
+
+**Learn first:** Class
+
+### TBox
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/tbox/
+
+**Meaning:** Terminology: axioms about classes.
+
+**Example:** Adult ⊑ Person
+
+**Learn first:** Axiom, Class
+
+### RBox
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rbox/
+
+**Meaning:** Axioms about properties: hierarchy and characteristics.
+
+**Example:** Lactose_Allergen ⊑ Effected_Allergen
+
+**Learn first:** Axiom, Property
+
+### ABox
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/abox/
+
+**Meaning:** Facts about individuals: the data.
+
+**Example:** Product(EAN_00004)
+
+**Learn first:** Axiom, Individual
+
+### Asserted vs inferred
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/asserted-vs-inferred/
+
+**Meaning:** Asserted = written in the file. Inferred = produced by a reasoner or rule engine. Protégé shows inferred items on a yellow background; reasoner inferences are not saved unless exported.
+
+**Example:** Yellow rows after running HermiT; RiskyProduct (inferred) under Product.
+
+**Learn first:** Axiom, Inference
+
+### OWL Lite / DL / Full
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-lite-dl-full/
+
+**Meaning:** OWL 1 levels. Lite: limited and fast. DL: expressive and decidable. Full: most expressive, fully RDF-compatible, undecidable.
+
+**Example:** The allergy project sits in OWL DL.
+
+**Learn first:** OWL, Decidability
+
+### Punning
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/punning/
+
+**Meaning:** Using one name as both a class and an individual. Rule of thumb: it takes you out of OWL DL, so avoid it. (Note: OWL 2 DL does allow a limited form of punning by treating the two uses separately; the advice still holds as good practice.)
+
+**Example:** Wrong: :Lactose a owl:Class ; a :Allergy . Right: :Allergy a owl:Class . :Lactose a :Allergy .
+
+**Learn first:** OWL Lite / DL / Full, Class, Individual
+
+### OWL 2 profiles (EL, QL, RL)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-2-profiles-el-ql-rl/
+
+**Meaning:** Subsets of OWL 2 that trade expressiveness for speed. EL: huge taxonomies (SNOMED CT). QL: query answering over databases. RL: runs on rule engines. OWL 2 DL: full expressiveness.
+
+**Example:** Project = OWL 2 DL. EL does not fit (no only, no cardinality); RL fits partly.
+
+**Learn first:** OWL Lite / DL / Full
+
+### Manchester syntax
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/manchester-syntax/
+
+**Meaning:** The readable OWL syntax used in Protégé.
+
+**Example:** Adult SubClassOf Person. RiskyProduct EquivalentTo Product and (Contain some (Triggers some Allergy)).
+
+**Learn first:** OWL
+
+### Functional syntax
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/functional-syntax/
+
+**Meaning:** The OWL syntax used in the standard's text.
+
+**Example:** SubClassOf(:Adult :Person)
+
+**Learn first:** OWL
+
+### OWL/XML
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-xml/
+
+**Meaning:** An XML syntax for OWL that can be schema-validated.
+
+**Example:** Listed in Protégé's Save as formats. SWRL rules sit in RDF/XML as swrl:Imp, so check none is lost when changing format.
+
+**Learn first:** OWL, XML
+
+### Disjoint classes
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/disjoint-classes/
+
+**Meaning:** No individual can belong to both classes. The guard of the model.
+
+**Example:** AllDisjointClasses(Person, Product, FoodAdditives, Allergy). Declare it from the start; added later, it makes all accumulated mistakes inconsistent at once.
+
+**Learn first:** Class, Axiom
+
+### Reasoner
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/reasoner/
+
+**Meaning:** Software that computes what an ontology entails. Three jobs: consistency, classification, realisation.
+
+**Example:** HermiT, Pellet.
+
+**Learn first:** Entailment, OWL
+
+### Consistency / inconsistency
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/consistency-inconsistency/
+
+**Meaning:** Consistent = no contradiction. An inconsistent ontology entails everything, so every query becomes meaningless; always check this first.
+
+**Example:** TC_009 Type Person, TC_009 Contain Nisin, Contain Domain Product, Person DisjointWith Product: inconsistent. Also Milk → Food and Milk → NOT Food.
+
+**Learn first:** Reasoner, Disjoint classes
+
+### Classification
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/classification/
+
+**Meaning:** Computing the full class hierarchy, including subclass links nobody wrote.
+
+**Example:** AllergicFood ⊑ Food and Food ⊑ Product: the hidden hierarchy comes out. RiskyProduct ⊑ Product.
+
+**Learn first:** Reasoner, rdfs:subClassOf
+
+### Realisation
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/realisation/
+
+**Meaning:** Computing every class each individual belongs to.
+
+**Example:** Milk → AllergicFood gives Milk → Food. TC_001 → Person, Adult, PersonAtRisk, LactoseIntolerantPerson.
+
+**Learn first:** Reasoner, Individual
+
+### Equivalent class
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/equivalent-class/
+
+**Meaning:** Two class expressions with exactly the same members.
+
+**Example:** RiskyProduct EquivalentTo Product and (Contain some (Triggers some Allergy)).
+
+**Learn first:** Class, Axiom
+
+### Necessary vs necessary-and-sufficient
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/necessary-vs-necessary-and-sufficient/
+
+**Meaning:** SubClassOf = necessary: members must meet it, but meeting it does not make you a member. EquivalentTo = necessary and sufficient: meeting it makes you a member.
+
+**Example:** PersonAtRisk ⊑ Person: a risky person is a person, yet no person is inferred risky. RiskyProduct ≡ ...: every product meeting it joins. PersonAtRisk is left as SubClassOf on purpose so a SWRL rule fills it and you can trace which rule did.
+
+**Learn first:** rdfs:subClassOf, Equivalent class
+
+### Defined class
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/defined-class/
+
+**Meaning:** A class given by an EquivalentTo definition, so the reasoner fills it.
+
+**Example:** RiskyProduct = {EAN_00001, EAN_00002, EAN_00003, EAN_00004}. University: GraduateCourse ≡ Course and (hasCredit some int[>= 500]) makes SW501 a GraduateCourse.
+
+**Learn first:** Necessary vs necessary-and-sufficient
+
+### Class expression
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/class-expression/
+
+**Meaning:** A class, possibly without a name, built from others with and, or, not, restrictions or a list.
+
+**Example:** Person and (hasAllergy some Allergy)
+
+**Learn first:** Class
+
+### Intersection / union / complement
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/intersection-union-complement/
+
+**Meaning:** and (⊓), or (⊔), not (¬). Under OWA, not holds only where absence is proved.
+
+**Example:** not (hasAllergy some Allergy) does not hold people with no known allergy, only those proved to have none.
+
+**Learn first:** Class expression, Open World Assumption (OWA)
+
+### Enumerated class (oneOf)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/enumerated-class-oneof/
+
+**Meaning:** A class defined by listing its members; it closes the set.
+
+**Example:** Allergy EquivalentTo {Lactose, Egg, Fish, Gluten}. The project deliberately did not close it, so new allergies need no model change.
+
+**Learn first:** Class expression, Individual
+
+### owl:sameAs
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-sameas/
+
+**Meaning:** Two IRIs name the same individual.
+
+**Example:** :Nisin owl:sameAs :E234 . :Soy_Lecitin owl:sameAs :E322 . Linking E-numbers to trade names merges supermarket catalogues.
+
+**Learn first:** Individual, IRI
+
+### owl:differentFrom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-differentfrom/
+
+**Meaning:** Two IRIs name different individuals.
+
+**Example:** :Nisin owl:differentFrom :Casein .
+
+**Learn first:** Individual
+
+### No Unique Name Assumption
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/no-unique-name-assumption/
+
+**Meaning:** OWL does not assume different names mean different things. Without differentFrom or disjointness, the reasoner says "they may be the same" and misses contradictions you expect.
+
+**Example:** One additive under its E-code and its trade name.
+
+**Learn first:** owl:sameAs, owl:differentFrom
+
+### AllDifferent
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/alldifferent/
+
+**Meaning:** Declares a whole set pairwise different. Needed for counting.
+
+**Example:** Needed so min 2 Contain can count two additives. Java: getOWLDifferentIndividualsAxiom(TC_005, TC_001).
+
+**Learn first:** No Unique Name Assumption
+
+### Property characteristics
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/property-characteristics/
+
+**Meaning:** Logical features of a property: functional, inverse functional, transitive, symmetric, asymmetric, irreflexive.
+
+**Example:** Shown as tick boxes in Protégé (Functional, Transitive, Asymmetric ...).
+
+**Learn first:** Property, RBox
+
+### Functional
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/functional/
+
+**Meaning:** At most one value per subject. Two different data values → inconsistency; two different individuals → they are inferred sameAs.
+
+**Example:** hasBMI functional: TC_001 hasBMI 23.92 and hasBMI 24.10 → INCONSISTENT. This makes a rule that writes two BMIs visible as an error.
+
+**Learn first:** Property characteristics, owl:sameAs
+
+### Inverse functional
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/inverse-functional/
+
+**Meaning:** The value identifies the subject.
+
+**Example:** hasBarcode
+
+**Learn first:** Functional
+
+### Transitive
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/transitive/
+
+**Meaning:** a→b and b→c give a→c.
+
+**Example:** hasIngredientPart
+
+**Learn first:** Property characteristics
+
+### Symmetric
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/symmetric/
+
+**Meaning:** a→b gives b→a.
+
+**Example:** crossReactsWith
+
+**Learn first:** Property characteristics
+
+### Asymmetric
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/asymmetric/
+
+**Meaning:** If a→b then never b→a.
+
+**Example:** Contain
+
+**Learn first:** Property characteristics
+
+### Irreflexive
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/irreflexive/
+
+**Meaning:** Nothing relates to itself.
+
+**Example:** Triggers
+
+**Learn first:** Property characteristics
+
+### Inverse property (inverseOf)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/inverse-property-inverseof/
+
+**Meaning:** A property running the other way.
+
+**Example:** containedIn InverseOf Contain: :Nisin :containedIn :EAN_00004 is inferred.
+
+**Learn first:** Property
+
+### Property chain
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/property-chain/
+
+**Meaning:** A super-property defined as a path through two or more properties (OWL 2).
+
+**Example:** mayTrigger SubPropertyChain Contain o Triggers gives :EAN_00004 :mayTrigger :Lactose without SWRL. Bringing the person's profile in still needs a rule.
+
+**Learn first:** rdfs:subPropertyOf
+
+## 7. Restrictions and advanced OWL
+
+Unnamed classes built from conditions.
+
+### Restriction
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/restriction/
+
+**Meaning:** An anonymous class: "things whose property P has values of a certain kind". Attached to a named class with SubClassOf or EquivalentTo; stored as a blank node.
+
+**Example:** `<owl:Restriction>` onProperty Contain, someValuesFrom FoodAdditives = "things containing at least one additive".
+
+**Learn first:** Class expression, Blank node
+
+### someValuesFrom (some, ∃)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/somevaluesfrom-some/
+
+**Meaning:** Existential: at least one value from the class. Looks for positive evidence: the language of risk.
+
+**Example:** RiskyProduct EquivalentTo Product and (Contain some (Triggers some Allergy)): EAN_00004 (Nisin → Lactose) and EAN_00001 (Alginic_Acid → Gluten) qualify.
+
+**Learn first:** Restriction
+
+### allValuesFrom (only, ∀)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/allvaluesfrom-only/
+
+**Meaning:** Universal: every value, if there is any, must be in the class. True when there are no values at all.
+
+**Example:** VeganProduct SubClassOf Product and (Contain only PlantBasedAdditive). Trap: a product with no declared additive satisfies it too.
+
+**Learn first:** Restriction
+
+### some vs only
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/some-vs-only/
+
+**Meaning:** some needs at least one matching value; only forbids non-matching values but is happy with none.
+
+**Example:** One allergen + one neutral additive: some true, only false. Only neutral additives: both false. No additive declared: some false, only true.
+
+**Learn first:** someValuesFrom (some, ∃), allValuesFrom (only, ∀)
+
+### hasValue (value)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/hasvalue-value/
+
+**Meaning:** Links to one specific individual (some links to a class). Mixing them up is the commonest cause of empty classes.
+
+**Example:** LactoseIntolerantPerson ≡ Person and (hasAllergy value Lactose) → TC_001, TC_002, TC_003. LactoseTrigger ≡ FoodAdditives and (Triggers value Lactose) → Nisin, Casein.
+
+**Learn first:** Restriction, Individual
+
+### Cardinality restriction (min, max, exactly)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/cardinality-restriction-min-max-exactly/
+
+**Meaning:** Counts values. Counting needs the individuals to be known as different.
+
+**Example:** min 1 Contain: every product has an additive. max 0 Contain: additive-free product. exactly 1 hasBarcode: one barcode.
+
+**Learn first:** Restriction, AllDifferent
+
+### Qualified cardinality
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/qualified-cardinality/
+
+**Meaning:** A count plus the class the values must be in (OWL 2).
+
+**Example:** MultiAdditiveProduct ≡ Product and (Contain min 2 FoodAdditives): EAN_00002, EAN_00003, EAN_00004 yes; EAN_00001 no (one additive).
+
+**Learn first:** Cardinality restriction (min, max, exactly)
+
+### Closure axiom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/closure-axiom/
+
+**Meaning:** An only restriction listing exactly the known values, which closes the world locally. Needed for any "safe" claim. Add it only to fully read labels.
+
+**Example:** EAN_00003 Type Contain only {Casein, Sodium_Ascorbite}.
+
+**Learn first:** allValuesFrom (only, ∀), Open World Assumption (OWA), Enumerated class (oneOf)
+
+### Safe-product pattern
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/safe-product-pattern/
+
+**Meaning:** only + not + closure together let the reasoner infer safety.
+
+**Example:** LactoseSafeProduct ≡ Product and (Contain only (not (Triggers value Lactose))). EAN_00001 (closed) is safe; EAN_00003 is not (Casein); EAN_00004 (not closed) stays undecided.
+
+**Learn first:** Closure axiom, Intersection / union / complement, hasValue (value)
+
+### Disjoint union
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/disjoint-union/
+
+**Meaning:** A class equals the union of pairwise disjoint subclasses.
+
+**Example:** Person DisjointUnionOf Adult, Minor.
+
+**Learn first:** Disjoint classes, Intersection / union / complement
+
+### HasKey
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/haskey/
+
+**Meaning:** Individuals of a class with the same key value are inferred to be the same.
+
+**Example:** HasKey(Product () (hasBarcode)). :P1 and :P2 both hasBarcode "8690504" → :P1 owl:sameAs :P2.
+
+**Learn first:** Property, owl:sameAs
+
+### Data range (datatype restriction)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/data-range-datatype-restriction/
+
+**Meaning:** A restricted datatype inside a class expression: an XSD facet used in OWL.
+
+**Example:** ObesePerson ≡ Person and (hasBMI some double[>= 30.0]). NormalWeightPerson ≡ Person and (hasBMI some double[>= 18.5, < 25.0]). TC_001 23.92 → normal; TC_004 33.43 → obese. Rule computes, OWL classifies.
+
+**Learn first:** Property, Facet
+
+### Negative property assertion
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/negative-property-assertion/
+
+**Meaning:** States explicitly that a relation does not hold. Use it only for tested absence.
+
+**Example:** NegativeObjectPropertyAssertion(:Contain :EAN_00001 :Nisin)
+
+**Learn first:** Open World Assumption (OWA), Property
+
+### General class axiom (GCI)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/general-class-axiom-gci/
+
+**Meaning:** A SubClassOf axiom whose left side is a class expression, not a named class.
+
+**Example:** Product and (Contain some (Triggers some Allergy)) SubClassOf RiskyProduct.
+
+**Learn first:** Restriction, rdfs:subClassOf
+
+### SROIQ (DL expressivity)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sroiq-dl-expressivity/
+
+**Meaning:** The description logic behind OWL 2 DL. Protégé's metrics panel prints the ontology's DL name; use it for profile checks.
+
+**Example:** Shown under Ontology metrics for ALLERGY_FIXED.owl.
+
+**Learn first:** Description logic (DL), OWL
+
+## 8. Protégé in practice
+
+Building ontologies, running the reasoner, reading explanations, saving inferences.
+
+### Protégé
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/protege/
+
+**Meaning:** Stanford's ontology editor. Eight steps: set IRI, add classes, declare disjointness, object properties with domain/range, data properties, individuals, run the reasoner, save as RDF/XML.
+
+**Example:** Reasoner → HermiT → Start; File → Save as RDF/XML.
+
+**Learn first:** OWL
+
+### Class expression editor
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/class-expression-editor/
+
+**Meaning:** Where restrictions are typed. Ctrl+Space completes; a red frame means a syntax error.
+
+**Example:** Class: RiskyProduct › Equivalent To › [+] → Product and (Contain some (Triggers some Allergy)).
+
+**Learn first:** Protégé, Class expression
+
+### Explanation (justification)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/explanation-justification/
+
+**Meaning:** The minimal set of axioms that causes an inference or a contradiction. Reading it is the key debugging skill.
+
+**Example:** Explanation for EAN_00004 Type RiskyProduct: EAN_00004 Contain Nisin; Nisin Triggers Lactose; Lactose Type Allergy; RiskyProduct EquivalentTo ...
+
+**Learn first:** Reasoner, Proof (layer)
+
+### Unsatisfiable class
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/unsatisfiable-class/
+
+**Meaning:** A class that can never have members; usually a modelling error.
+
+**Example:** A max 0 restriction combined with an assertion gives an empty-class contradiction.
+
+**Learn first:** Consistency / inconsistency
+
+### Synchronise reasoner
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/synchronise-reasoner/
+
+**Meaning:** Refreshes results after an edit. In code: flush().
+
+**Example:** Reasoner › Synchronise.
+
+**Learn first:** Reasoner, Protégé
+
+### DL Query
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/dl-query/
+
+**Meaning:** Ask a class expression without adding a class: the fastest way to test a hypothesis.
+
+**Example:** Person and (hasAllergy value Lactose) → TC_001, TC_002, TC_003.
+
+**Learn first:** Protégé, Class expression
+
+### Ontology metrics
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/ontology-metrics/
+
+**Meaning:** Counts of axioms, logical axioms, classes, properties, individuals, rules. Many classes but few logical axioms means a taxonomy without logic.
+
+**Example:** ALLERGY_FIXED.owl: 118 axioms, 93 logical, 6 classes, 9 object properties, 6 data properties, 17 individuals, 7 SWRL rules.
+
+**Learn first:** Axiom, Protégé
+
+### Materialisation
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/materialisation/
+
+**Meaning:** Writing inferences into the file as asserted axioms so any client can read them without a reasoner. Inference is temporary; materialisation is permanent.
+
+**Example:** File → Export inferred axioms; InferredOntologyGenerator; Drools → OWL. PersonAtRisk(TC_001) saved in ALLERGY_INFERRED.owl.
+
+**Learn first:** Asserted vs inferred
+
+### Protégé plugins
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/protege-plugins/
+
+**Meaning:** SWRLTab (rules), SQWRLTab (queries), HermiT / Openllet (reasoners), OntoGraf (graph view), Cellfie (individuals from Excel). Install via File → Check for plugins.
+
+**Example:** OntoGraf shows TC_001 → Lactose ← Nisin and TC_001 → EAN_00004 → Nisin: the cycle where the risk lies.
+
+**Learn first:** Protégé
+
+## 9. How reasoners work
+
+What happens inside a reasoner, and how reasoners differ.
+
+### Tableau (refutation)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/tableau-refutation/
+
+**Meaning:** The reasoner does not prove directly; it assumes the opposite and tries to build a model. If no model exists, the opposite is false, so the statement is entailed.
+
+**Example:** Assume "TC_001 is not at risk"; if no model can be built, TC_001 is at risk.
+
+**Learn first:** Reasoner, Consistency / inconsistency
+
+### Complexity (2NEXPTIME)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/complexity-2nexptime/
+
+**Meaning:** OWL 2 DL reasoning is decidable but 2NEXPTIME in the worst case; optimisations make it fast in practice.
+
+**Example:** Despite the worst case, a reasoner typically classifies an ontology with thousands of individuals in a few seconds.
+
+**Learn first:** Tableau (refutation), Decidability
+
+### Hypertableau
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/hypertableau/
+
+**Meaning:** HermiT's variant of tableau, with less branching; strong on number restrictions.
+
+**Example:** HermiT 1.4.5.
+
+**Learn first:** Tableau (refutation)
+
+### Reasoner family
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/reasoner-family/
+
+**Meaning:** HermiT (hypertableau, OWL 2 DL, the default), Pellet/Openllet (tableau, runs SWRL itself, explanations, SPARQL-DL), JFact (Java port of FaCT++), FaCT++ (C++), ELK (OWL 2 EL only).
+
+**Example:** Same code, three engines: HermiT risk=4 in 812 ms, Openllet 1104 ms, JFact 935 ms. Results must agree. ELK ignores only and cardinality, so it does not fit.
+
+**Learn first:** Reasoner, OWL 2 profiles (EL, QL, RL)
+
+## 10. Rules: SWRL
+
+What OWL cannot say (arithmetic, multi-property chains), rules can.
+
+### Rule
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rule/
+
+**Meaning:** An if-then statement: when the body holds, the head is added.
+
+**Example:** S5_Adult
+
+**Learn first:** Inference
+
+### Horn rule
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/horn-rule/
+
+**Meaning:** A rule whose body is an AND of conditions and whose head is one conclusion.
+
+**Example:** Every SWRL rule has this shape.
+
+**Learn first:** Rule
+
+### RuleML
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/ruleml/
+
+**Meaning:** A markup language for rules. SWRL = OWL DL + RuleML Horn rules.
+
+**Example:** Cited as SWRL's origin (W3C submission, 2004).
+
+**Learn first:** Horn rule, XML
+
+### SWRL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/swrl/
+
+**Meaning:** Semantic Web Rule Language: Horn-style rules over OWL classes and properties. Sits above OWL, below the query layer.
+
+**Example:** S1 to S7 in the allergy project: the risk chain and the BMI calculation.
+
+**Learn first:** OWL, Horn rule, RuleML
+
+### Body (antecedent)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/body-antecedent/
+
+**Meaning:** The conditions before the arrow, joined by ^ (AND).
+
+**Example:** Person(?p) ^ hasAge(?p, ?a) ^ swrlb:greaterThanOrEqual(?a, 18)
+
+**Learn first:** SWRL
+
+### Head (consequent)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/head-consequent/
+
+**Meaning:** What is written when the body matches.
+
+**Example:** -> Adult(?p)
+
+**Learn first:** SWRL
+
+### Variable
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/variable/
+
+**Meaning:** ?name; bound to an individual or a value when the rule matches.
+
+**Example:** ?p
+
+**Learn first:** SWRL
+
+### Atom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/atom/
+
+**Meaning:** One condition or conclusion. Kinds: class, object property, data property, built-in, sameAs/differentFrom, data range, individual constant.
+
+**Example:** Person(?p); Contain(?u, ?f); hasAge(?p, ?a); swrlb:divide(?b, ?w, ?h2); xsd:int(?a); Triggers(?f, Lactose).
+
+**Learn first:** Body (antecedent), Head (consequent), Variable
+
+### Class atom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/class-atom/
+
+**Meaning:** C(?x). In the head it writes a new membership. In the body it also sees memberships inferred by RDFS/OWL.
+
+**Example:** Effected_Allergen(?p, ?f) -> PersonAtRisk(?p). Adult(?p) in a body also matches inferred adults.
+
+**Learn first:** Atom, Class
+
+### Object vs data property atom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/object-vs-data-property-atom/
+
+**Meaning:** An object property atom's second argument is an individual; a data property atom's is a value. Mixing them is the commonest error.
+
+**Example:** hasAllergy(?p, "Lactose") never matches: Lactose is an individual, not text.
+
+**Learn first:** Atom, Property
+
+### Built-in
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/built-in/
+
+**Meaning:** A swrlb: function. Comparison: equal, notEqual, lessThan, greaterThanOrEqual. Arithmetic: add, subtract, multiply, divide, pow, round. Text: stringConcat, contains, matches, upperCase. Dates: date, dayTimeDuration, subtractDates. Lists: listConcat, length, member.
+
+**Example:** swrlb:matches(?c, "E3[0-9]{2}") marks Ascorbic_Acid (E300) as Antioxidant; swrlb:stringConcat(?msg, "RISK: ", ?n) gives "RISK: Ayse".
+
+**Learn first:** Atom
+
+### Result-first convention
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/result-first-convention/
+
+**Meaning:** In arithmetic built-ins the first argument receives the result. Comparisons return only true or false.
+
+**Example:** swrlb:multiply(?h2, ?h, ?h) means ?h2 = ?h × ?h; swrlb:divide(?b, ?w, ?h2) means ?b = ?w ÷ ?h2.
+
+**Learn first:** Built-in
+
+### Safe rule
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/safe-rule/
+
+**Meaning:** Every head variable must be bound in the body. SWRL cannot create new individuals.
+
+**Example:** Wrong: Person(?p) -> Effected_Allergen(?p, ?f). Right: add ChooseProduct(?p, ?u) ^ Contain(?u, ?f) to the body.
+
+**Learn first:** Variable, Head (consequent)
+
+### DL-safe restriction
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/dl-safe-restriction/
+
+**Meaning:** Rule variables bind only to named individuals. This keeps OWL DL + rules decidable; rules do not see anonymous individuals (ones only known to exist).
+
+**Example:** No problem in the project: every person, product, additive and allergy is a named individual.
+
+**Learn first:** Safe rule, Decidability
+
+### Specific vs generic rule
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/specific-vs-generic-rule/
+
+**Meaning:** A specific rule hard-codes individuals: easy to read, but one rule per additive, so it does not scale. A generic rule uses shared variables.
+
+**Example:** S1_FishRisk fixes Fish and Sodium_Ascorbite; S2 and S3 are near copies. S6_GenericAllergen replaces S1 to S3 because ?al is shared by hasAllergy and Triggers.
+
+**Learn first:** SWRL, Variable
+
+### Arithmetic rule
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/arithmetic-rule/
+
+**Meaning:** A rule that computes a new value.
+
+**Example:** S4_BMI: TC_004 w=91.0, h=1.65 → h2=2.7225 → b=33.43. The temporary ?h2 needs no property.
+
+**Learn first:** Built-in, Result-first convention
+
+### Threshold rule
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/threshold-rule/
+
+**Meaning:** Classifies by comparing with a limit.
+
+**Example:** S5_Adult: TC_001 (38) Adult, TC_003 (35) Adult, TC_004 (54) Adult, TC_002 (13) not.
+
+**Learn first:** Built-in
+
+### Negative test case
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/negative-test-case/
+
+**Meaning:** An individual for which a rule must not fire; proves the threshold is written right.
+
+**Example:** TC_002 (13) must not become Adult.
+
+**Learn first:** Threshold rule
+
+### Silent literal-type failure
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/silent-literal-type-failure/
+
+**Meaning:** If a value is an untyped string, numeric built-ins do not match and the rule produces nothing, with no error.
+
+**Example:** `<hasWeight>`67.5`</hasWeight>` without rdf:datatype: S4 runs and returns nothing. Write each rule's expected output count in advance.
+
+**Learn first:** Typed literal (datatype), Built-in
+
+### Negation in SWRL (monotonicity)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/negation-in-swrl-monotonicity/
+
+**Meaning:** SWRL has no not atom. Reasoning is monotonic (new facts never remove conclusions) and the world is open, so missing data cannot count as absence. Options: state negatives explicitly, use OWL closure + only, or SQWRL set difference.
+
+**Example:** "Person with no allergen" cannot be written. K4_SafeChoice needs an explicit NotTriggers property.
+
+**Learn first:** SWRL, Open World Assumption (OWA)
+
+### swrl:Imp
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/swrl-imp/
+
+**Meaning:** How a rule is stored in RDF/XML: body and head as RDF lists of atoms. Do not hand-edit.
+
+**Example:** `<swrl:Imp rdf:about="#S5_Adult">` `<swrl:body>` `<swrl:AtomList>` ...
+
+**Learn first:** SWRL, RDF/XML
+
+### Rule engine
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rule-engine/
+
+**Meaning:** Software that matches rule bodies against facts and writes the heads.
+
+**Example:** Drools.
+
+**Learn first:** Rule
+
+### Forward chaining
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/forward-chaining/
+
+**Meaning:** Start from the facts, fire every rule whose body matches, repeat with the new facts.
+
+**Example:** S1 to S3 write sub-properties → RDFS lifts them to Effected_Allergen → S6 → S7 gives PersonAtRisk. The engine finds this order itself.
+
+**Learn first:** Rule engine
+
+### Fixed point
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/fixed-point/
+
+**Meaning:** The state where another round adds nothing; the engine stops there. Rule order is not writing order.
+
+**Example:** ObeseAtRisk cannot fire before S4 has written hasBMI; the engine waits for it.
+
+**Learn first:** Forward chaining
+
+### Drools
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/drools/
+
+**Meaning:** The production-rule engine SWRLAPI uses to run SWRL.
+
+**Example:** 1 OWL+SWRL → Drools: "Transferred 118 OWL axioms and 7 SWRL rules". 2 Run Drools: "14 inferred axioms". 3 Drools → OWL. Skip step 3 and the ontology does not change.
+
+**Learn first:** Rule engine, Forward chaining
+
+### SWRLTab
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/swrltab/
+
+**Meaning:** Protégé tab to write, list and run rules. A rule must have a name.
+
+**Example:** Rule editor: Name S6_GenericAllergen, Comment "Generic risk chain", "Rule is valid".
+
+**Learn first:** Protégé, SWRL, Drools
+
+### DL reasoner vs rule engine
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/dl-reasoner-vs-rule-engine/
+
+**Meaning:** HermiT: tableau, open world, no arithmetic, results in memory, sees anonymous individuals, finds inconsistency. Drools: forward chaining, arithmetic via built-ins, writes results into the ontology, DL-safe, does not find inconsistency. Split: SWRL computes and chains, OWL classifies and checks.
+
+**Example:** Pipeline steps 3 and 7 (HermiT checks) versus step 5 (Drools infer()).
+
+**Learn first:** Reasoner, Rule engine, DL-safe restriction
+
+### ROWL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rowl/
+
+**Meaning:** Protégé plugin that turns some SWRL rules into OWL axioms. Cannot translate arithmetic or built-ins.
+
+**Example:** Product(?u) ^ Contain(?u, ?f) ^ Triggers(?f, ?al) -> RiskyProduct(?u) becomes a general class axiom (GCI). Gain: no rule engine. Loss: which additive is guilty. S4 (BMI) cannot be translated.
+
+**Learn first:** SWRL, General class axiom (GCI)
+
+### RIF
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/rif/
+
+**Meaning:** W3C Rule Interchange Format; on the rule layer next to SWRL.
+
+**Example:** RIF sits on the rule layer of the stack, next to SWRL.
+
+**Learn first:** Rule
+
+### OWL 2 RL materialisation / RDFox
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-2-rl-materialisation-rdfox/
+
+**Meaning:** Running OWL 2 RL as rules to precompute all inferences; scales to very large data.
+
+**Example:** Useful when a catalogue grows to millions of products and every inference should be computed ahead of time.
+
+**Learn first:** OWL 2 profiles (EL, QL, RL), Materialisation
+
+### SPIN / SHACL Rules
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/spin-shacl-rules/
+
+**Meaning:** SPARQL-based rules on an RDF stack.
+
+**Example:** Named as an alternative to SWRL.
+
+**Learn first:** SPARQL, Rule
+
+## 11. Programming: OWL API, SWRLAPI, SQWRL
+
+The same ideas from Java: build the ontology, ask the reasoner, run rules, query results.
+
+### OWL API
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-api/
+
+**Meaning:** Java library that works at the axiom level, not the triple level, with one interface for all reasoners.
+
+**Example:** df.getOWLObjectSomeValuesFrom(contain, additives) is one object; in Jena the same restriction is 6 to 8 triples plus blank nodes.
+
+**Learn first:** OWL, Axiom
+
+### OWLOntologyManager
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owlontologymanager/
+
+**Meaning:** Loads, saves and applies changes.
+
+**Example:** OWLManager.createOWLOntologyManager()
+
+**Learn first:** OWL API
+
+### OWLDataFactory
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owldatafactory/
+
+**Meaning:** Makes entities and axioms. A factory, not a store.
+
+**Example:** man.getOWLDataFactory()
+
+**Learn first:** OWL API
+
+### OWLOntology (a set of axioms)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owlontology-a-set-of-axioms/
+
+**Meaning:** An ontology is an unordered set of axioms with no duplicates; entities exist only through axioms.
+
+**Example:** Adding the same axiom twice leaves the count unchanged.
+
+**Learn first:** OWL API, Axiom
+
+### OWLEntity / OWLClassExpression / OWLAxiom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owlentity-owlclassexpression-owlaxiom/
+
+**Meaning:** Everything is an OWLObject. Entities have IRIs; class expressions are named or anonymous classes; only axioms can be added. All objects are immutable: delete and re-add instead of editing.
+
+**Example:** OWLClass is both an OWLEntity and an OWLClassExpression.
+
+**Learn first:** OWL API, Class expression
+
+### Reference vs adding (addAxiom)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/reference-vs-adding-addaxiom/
+
+**Meaning:** getOWLClass(...) only makes a reference; only addAxiom changes the ontology.
+
+**Example:** df.getOWLClass(NS + "Vegan") leaves getAxiomCount() unchanged; man.addAxiom(ont, df.getOWLDeclarationAxiom(c)) adds one.
+
+**Learn first:** OWLDataFactory, OWLOntology (a set of axioms)
+
+### Declaration axiom
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/declaration-axiom/
+
+**Meaning:** Says an entity exists. Not needed when another axiom already mentions it.
+
+**Example:** 4 declarations for Person, Product, FoodAdditives, Allergy. Not needed for EAN_00005: its class assertion implies it.
+
+**Learn first:** Declaration, Reference vs adding (addAxiom)
+
+### Assertion axioms
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/assertion-axioms/
+
+**Meaning:** ABox facts in code: ClassAssertion (Protégé's Types row), ObjectPropertyAssertion(P, subject, object), DataPropertyAssertion.
+
+**Example:** getOWLClassAssertionAxiom(cls("Product"), ind("EAN_00005")); getOWLObjectPropertyAssertionAxiom(op("Contain"), ind("EAN_00005"), ind("Whey_Protein")). 5 axioms in total; S6 fires for TC_001 (Lactose) and TC_004 (Gluten) if they choose it.
+
+**Learn first:** ABox, OWL API
+
+### getOWLLiteral and literal types
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/getowlliteral-and-literal-types/
+
+**Meaning:** The Java argument type decides the literal type.
+
+**Example:** getOWLLiteral(38) → "38"^^xsd:int (S5 works); getOWLLiteral("38") → xsd:string (S5 fails); getOWLLiteral("Riskli", "tr") → "Riskli"@tr.
+
+**Learn first:** Typed literal (datatype), OWL API
+
+### Signature
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/signature/
+
+**Meaning:** All entities named in the ontology. Not the same as the axiom count.
+
+**Example:** Class 8, object properties 9, data properties 6, individuals 17 (generated file: 121 axioms, 96 logical).
+
+**Learn first:** OWLOntology (a set of axioms)
+
+### EntitySearcher
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/entitysearcher/
+
+**Meaning:** Reads asserted values only; inferred values need the reasoner.
+
+**Example:** EntitySearcher.getObjectPropertyValues(ind("TC_003"), op("hasAllergy"), ont) → Fish, Lactose.
+
+**Learn first:** OWL API, Asserted vs inferred
+
+### Ontology change (AddAxiom / RemoveAxiom)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/ontology-change-addaxiom-removeaxiom/
+
+**Meaning:** Batch changes. Removal needs the exact same axiom; a different literal type fails silently.
+
+**Example:** Remove EAN_00001 Contain Alginic_Acid; if the axiom is not identical, applied comes back empty.
+
+**Learn first:** OWLOntologyManager
+
+### Change listener (audit trail)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/change-listener-audit-trail/
+
+**Meaning:** Logs every added and removed axiom: who added what, when.
+
+**Example:** The practical counterpart of the Trust layer.
+
+**Learn first:** Ontology change (AddAxiom / RemoveAxiom), Trust (layer)
+
+### Imports and import closure
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/imports-and-import-closure/
+
+**Meaning:** One ontology imports another. Imports.INCLUDED reads the closure; reasoners always use it. AutoIRIMapper maps remote IRIs to local files.
+
+**Example:** The service ontology imports http://example.org/AllergyOntology.
+
+**Learn first:** OWLOntology (a set of axioms), IRI
+
+### Document format
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/document-format/
+
+**Meaning:** Class that picks the output syntax.
+
+**Example:** RDFXMLDocumentFormat (project), TurtleDocumentFormat, FunctionalSyntaxDocumentFormat, ManchesterSyntaxDocumentFormat, OWLXMLDocumentFormat.
+
+**Learn first:** Serialisation, OWL API
+
+### Profile checker
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/profile-checker/
+
+**Meaning:** Tests whether an ontology is inside a profile and lists violations. Adding rules does not push it out of DL; SWRL is a separate layer.
+
+**Example:** new OWL2DLProfile().checkOntology(ont).isInProfile()
+
+**Learn first:** OWL 2 profiles (EL, QL, RL), OWL API
+
+### Version pinning
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/version-pinning/
+
+**Meaning:** Keep the whole project on one OWL API branch; mixed versions cause NoSuchMethodError.
+
+**Example:** OWL API 4.5.29, HermiT 1.4.5.519, swrlapi-drools-engine 2.1.2, Java 8. Check with mvn dependency:tree.
+
+**Learn first:** OWL API
+
+### OWLReasoner / ReasonerFactory
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owlreasoner-reasonerfactory/
+
+**Meaning:** One interface, many engines; only the factory line changes.
+
+**Example:** new org.semanticweb.HermiT.ReasonerFactory(); new openllet.owlapi.OpenlletReasonerFactory(); new JFactFactory(); new ElkReasonerFactory().
+
+**Learn first:** Reasoner, OWL API, Reasoner family
+
+### Reasoner queries
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/reasoner-queries/
+
+**Meaning:** isConsistent(); getUnsatisfiableClasses(); getSubClasses / getSuperClasses(c, direct); getInstances(c, direct); getTypes(i, direct); getObjectPropertyValues; isEntailed(axiom). true = direct only, false = whole hierarchy. Results are NodeSets (equivalent classes grouped), flattened with getFlattened(). isEntailed false means "not entailed", not "false".
+
+**Example:** getInstances(PersonAtRisk) → TC_001 to TC_004; getTypes(TC_001) → Person, Adult, PersonAtRisk, LactoseIntolerantPerson; isEntailed(PersonAtRisk(TC_001)) → true.
+
+**Learn first:** OWLReasoner / ReasonerFactory, Consistency / inconsistency, Classification, Realisation
+
+### Buffering and flush()
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/buffering-and-flush/
+
+**Meaning:** The reasoner buffers changes; after an edit call flush() or make a new reasoner, or you get old results.
+
+**Example:** addAxiom, then r.flush(), then getInstances.
+
+**Learn first:** OWLReasoner / ReasonerFactory
+
+### precomputeInferences
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/precomputeinferences/
+
+**Meaning:** Computes the hierarchy and class assertions up front.
+
+**Example:** r.precomputeInferences(InferenceType.CLASS_ASSERTIONS, InferenceType.CLASS_HIERARCHY)
+
+**Learn first:** OWLReasoner / ReasonerFactory
+
+### InferredOntologyGenerator
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/inferredontologygenerator/
+
+**Meaning:** Writes chosen kinds of inferred axioms into the ontology. Pick only what readers need.
+
+**Example:** Class assertions (PersonAtRisk), subclasses (RiskyProduct), property assertions (Effected_Allergen); skip disjoint classes, it bloats the file.
+
+**Learn first:** Materialisation, OWLReasoner / ReasonerFactory
+
+### ExplanationGenerator
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/explanationgenerator/
+
+**Meaning:** The code version of Protégé's Explain.
+
+**Example:** Nisin typed as both FoodAdditives and Allergy → isConsistent() false, justified by FoodAdditives(Nisin), Allergy(Nisin), DisjointClasses(...).
+
+**Learn first:** Explanation (justification), OWLReasoner / ReasonerFactory
+
+### SWRLAPI
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/swrlapi/
+
+**Meaning:** Stanford library that reads and writes rules and hands them to the engine. One Maven dependency brings SWRLAPI, Drools and SQWRL.
+
+**Example:** swrlapi-drools-engine 2.1.2
+
+**Learn first:** SWRL, OWL API
+
+### SWRLRuleEngine and infer()
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/swrlruleengine-and-infer/
+
+**Meaning:** createSWRLRuleEngine(ont), then infer(): transfer, run, write back. The code version of the three buttons. Results are asserted, so EntitySearcher can read them.
+
+**Example:** Axiom count before and after: "Rule output: 14 axioms". 0 means a literal-type or namespace error.
+
+**Learn first:** SWRLAPI, Drools, Materialisation
+
+### createSWRLRule
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/createswrlrule/
+
+**Meaning:** Adds a rule as text in Protégé syntax; a bad rule raises SWRLParseException or SWRLRuleEngineException.
+
+**Example:** createSWRLRule("S8_Obese", "Person(?p) ^ hasBMI(?p, ?b) ^ swrlb:greaterThanOrEqual(?b, 30.0) -> ObesePerson(?p)"). S9 with "18" as text fails: incompatible argument types (xsd:int, xsd:string).
+
+**Learn first:** SWRLRuleEngine and infer()
+
+### SQWRL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sqwrl/
+
+**Meaning:** Semantic Query-Enhanced Web Rule Language: a SWRL body with a query operator in the head. Returns a table and never changes the ontology.
+
+**Example:** Person(?p) ^ hasAge(?p,?a) ^ swrlb:greaterThan(?a,18) -> sqwrl:select(?p, ?a)
+
+**Learn first:** SWRL
+
+### sqwrl:select / selectDistinct
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sqwrl-select-selectdistinct/
+
+**Meaning:** Chooses columns; selectDistinct drops repeats.
+
+**Example:** Q1: Person(?p) ^ hasName(?p, ?n) ^ hasBMI(?p, ?b) -> sqwrl:select(?n, ?b): Ayse 23.92, FATMA 28.26, MEHMET 26.60, AYNUR 33.43. Empty before infer(), since S4 writes hasBMI.
+
+**Learn first:** SQWRL
+
+### Aggregates (count, sum, avg, min, max)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/aggregates-count-sum-avg-min-max/
+
+**Meaning:** Summaries over the matches.
+
+**Example:** Product(?u) ^ Contain(?u, ?f) -> sqwrl:count(?f)
+
+**Learn first:** SQWRL
+
+### orderBy / orderByDescending / limit / columnNames
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/orderby-orderbydescending-limit-columnnames/
+
+**Meaning:** Sort, cap the rows, name the columns.
+
+**Example:** ... -> sqwrl:select(?n, ?b) ^ sqwrl:orderByDescending(?b) ^ sqwrl:limit(2) → AYNUR 33.43, FATMA 28.26.
+
+**Learn first:** SQWRL
+
+### Set operations (makeSet, difference, intersection)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/set-operations-makeset-difference-intersection/
+
+**Meaning:** Build sets and combine them. Set difference gives negation at query level: a closed world inside the query only.
+
+**Example:** Person(?p) ^ sqwrl:makeSet(?all, ?p) ^ PersonAtRisk(?r) ^ sqwrl:makeSet(?risky, ?r) ^ sqwrl:difference(?safe, ?all, ?risky) -> sqwrl:select(?safe)
+
+**Learn first:** SQWRL, Closed World Assumption (CWA)
+
+### SQWRLQueryEngine / SQWRLResult
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sqwrlqueryengine-sqwrlresult/
+
+**Meaning:** Run a named query from Java and read rows like JDBC. The wrong getter throws, so nothing fails silently.
+
+**Example:** runSQWRLQuery("Q1", ...); while (res.next()) res.getValue("n").getLiteral().
+
+**Learn first:** SQWRL, SWRLAPI
+
+### SQWRLTab
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sqwrltab/
+
+**Meaning:** Protégé tab to run queries and save results as CSV. Safe to experiment: it changes nothing.
+
+**Example:** AYNUR 33.43, FATMA 28.26, MEHMET 26.60.
+
+**Learn first:** Protégé, SQWRL
+
+### Eight-step pipeline (Main.java)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/eight-step-pipeline-main-java/
+
+**Meaning:** Load → inventory → HermiT pre-check → set up rule engine → infer() → SQWRL → HermiT post-check → save the inferred file. Steps 3 and 7 are the same check; the difference is the proof.
+
+**Example:** PersonAtRisk before: []; after: [TC_001, TC_002, TC_003, TC_004]. Adult after: [TC_001, TC_003, TC_004].
+
+**Learn first:** SWRLRuleEngine and infer(), Reasoner queries, SQWRL, InferredOntologyGenerator
+
+## 12. Semantic web services
+
+Describing a service with an ontology so machines can find, call and chain it.
+
+### Web service
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/web-service/
+
+**Meaning:** A program called over the network.
+
+**Example:** GET /allergy/check?tc=TC_001&ean=EAN_00004
+
+
+### WSDL
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/wsdl/
+
+**Meaning:** The syntactic contract: where to call and with which XML types. It does not say what the service does.
+
+**Example:** Operation checkProduct with tc and ean as xs:string and risk as xs:boolean. "checkProduct" is just text.
+
+**Learn first:** Web service, XSD (XML Schema)
+
+### Semantic web service
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/semantic-web-service/
+
+**Meaning:** A service whose inputs and outputs are typed by ontology classes, so discovery, invocation and composition can be automatic.
+
+**Example:** Inputs typed Person and Product, not xs:string.
+
+**Learn first:** Web service, Ontology
+
+### OWL-S
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/owl-s/
+
+**Meaning:** An upper ontology for services (W3C Member Submission, 2004) in three parts.
+
+**Example:** AllergyCheckService presents AllergyCheckProfile, describedBy AllergyCheckProcess, supports AllergyCheckGrounding.
+
+**Learn first:** Semantic web service, OWL
+
+### Service profile
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/service-profile/
+
+**Meaning:** What the service does (its advert). Discovery reads only this.
+
+**Example:** serviceName "Allergy Risk Check"; hasInput PersonIn, ProductIn; hasOutput RiskOut.
+
+**Learn first:** OWL-S
+
+### IOPE
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/iope/
+
+**Meaning:** Input, Output, Precondition, Effect. Precondition and effect can be written in SWRL.
+
+**Example:** Input: Person, Product. Output: risky additives, risk status. Precondition: Person(?p) ^ hasAllergy(?p, ?a) → CanBeChecked(?p). Effect: Effected_Allergen(?p, ?f) → PersonAtRisk(?p), the same as S7.
+
+**Learn first:** Service profile, SWRL
+
+### parameterType
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/parametertype/
+
+**Meaning:** Types a parameter with an ontology class IRI; subclasses such as Adult are accepted automatically.
+
+**Example:** PersonIn parameterType http://example.org/AllergyOntology#Person.
+
+**Learn first:** IOPE, IRI
+
+### Process model
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/process-model/
+
+**Meaning:** How the service works.
+
+**Example:** Load profile → load content → run rules → build report.
+
+**Learn first:** OWL-S
+
+### Atomic / simple / composite process
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/atomic-simple-composite-process/
+
+**Meaning:** Atomic: one directly callable step. Simple: abstract, not callable. Composite: sub-processes joined by control constructs.
+
+**Example:** CheckRiskProcess (atomic). AllergyCheckProcess (composite): Sequence of LoadPersonProfile, LoadProductContent, RunSWRLRules, BuildRiskReport.
+
+**Learn first:** Process model
+
+### Control constructs
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/control-constructs/
+
+**Meaning:** Sequence, Split, Split-Join, If-Then-Else, Repeat-While, Choice.
+
+**Example:** If-Then-Else: if at risk, suggest an alternative product. Repeat-While: each product in the basket. Choice: local ontology or remote SPARQL endpoint.
+
+**Learn first:** Atomic / simple / composite process
+
+### Binding (data flow)
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/binding-data-flow/
+
+**Meaning:** Declares how one step's outputs feed the next (process:Binding).
+
+**Example:** LoadProductContent: in chosenProduct → out additives[].
+
+**Learn first:** Process model
+
+### Grounding
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/grounding/
+
+**Meaning:** How to call it: maps abstract parameters to a concrete endpoint and message parts.
+
+**Example:** PersonIn mapped to the WSDL message part tc.
+
+**Learn first:** OWL-S, WSDL
+
+### Service discovery and match degrees
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/service-discovery-and-match-degrees/
+
+**Meaning:** Requested and offered types are compared by the reasoner (subclass checks), not text similarity. Degrees: Exact, Plug-in, Subsume, Fail.
+
+**Example:** Exact: Person → Person. Plug-in: client asks Adult, service accepts Person. Subsume: client asks Person, service accepts only Adult. Fail: Product vs Allergy.
+
+**Learn first:** Semantic web service, Classification
+
+### Service composition
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/service-composition/
+
+**Meaning:** Chaining services when one's output type fits the next one's input.
+
+**Example:** suggestAlternatives("TC_001") → [EAN_00001, EAN_00002].
+
+**Learn first:** Service profile
+
+### Gateway pattern
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/gateway-pattern/
+
+**Meaning:** One class holds all IRI knowledge, so the endpoint never touches the ontology.
+
+**Example:** OntologyGateway with ind(), op(), cls() helpers.
+
+**Learn first:** OWL API
+
+### WSMO, SAWSDL, Hydra
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/wsmo-sawsdl-hydra/
+
+**Meaning:** Alternatives: WSMO/WSML (goal-oriented, research), SAWSDL (light semantic annotations on WSDL, a W3C Recommendation), Hydra + JSON-LD (REST + linked data, the most common today).
+
+**Example:** Pick WSMO for goal-driven research systems, SAWSDL to annotate an existing WSDL, and Hydra + JSON-LD for a REST API.
+
+**Learn first:** OWL-S
+
+## 13. Related standards
+
+Neighbouring standards worth knowing.
+
+### SOSA/SSN
+
+URL: https://mohammad007kh.github.io/semantic-web-dictionary/term/sosa-ssn/
+
+**Meaning:** W3C ontologies (2017 Recommendation) for sensors, observations, samples and actuators. Useful whenever you need to record measurements, such as sensor readings or performance figures.
+
+
+**Learn first:** Ontology, OWL

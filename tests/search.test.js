@@ -11,6 +11,41 @@ test('normalize lowercases, strips accents and punctuation', () => {
   assert.equal(normalize('  OWL   2  '), 'owl 2');
 });
 
+test('normalize handles Turkish dotted and dotless i', () => {
+  assert.equal(normalize('İstanbul'), 'istanbul');
+  assert.equal(normalize('ılık ÇİZGE'), 'ilik cizge');
+});
+
+test('normalize unifies Arabic and Persian letter variants', () => {
+  assert.equal(normalize('كلاس'), normalize('کلاس'));
+  assert.equal(normalize('خاصية'), normalize('خاصیه'));
+  assert.equal(normalize('أنطولوجيا'), normalize('انطولوجيا'));
+});
+
+test('normalize strips Arabic diacritics and tatweel', () => {
+  assert.equal(normalize('المُستدِل'), normalize('المستدل'));
+  assert.equal(normalize('قـاعدة'), normalize('قاعدة'));
+});
+
+test('normalize treats ZWNJ as a word break', () => {
+  assert.equal(normalize('هستی‌شناسی'), 'هستی شناسی');
+});
+
+test('normalize converts Arabic-Indic and Persian digits', () => {
+  assert.equal(normalize('OWL ۲ و ٢'), 'owl 2 و 2');
+});
+
+test('native-script aliases are searchable', () => {
+  const terms = [
+    { id: 1, name: 'Ontology', aliases: ['هستی‌شناسی', 'ontoloji', 'الأنطولوجيا'], meaning: 'x', example: '' },
+    { id: 2, name: 'Class', aliases: ['کلاس', 'sınıf', 'صنف'], meaning: 'y', example: '' },
+  ];
+  assert.equal(search(terms, 'هستی شناسی')[0].term.name, 'Ontology');
+  assert.equal(search(terms, 'الانطولوجيا')[0].term.name, 'Ontology');
+  assert.equal(search(terms, 'sinif')[0].term.name, 'Class');
+  assert.equal(search(terms, 'كلاس')[0].term.name, 'Class');
+});
+
 test('compact removes all spaces', () => {
   assert.equal(compact('Open World Assumption'), 'openworldassumption');
 });

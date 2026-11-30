@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammad007kh.github.io/semantic-web-dictionary/sitemap.xml
